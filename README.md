@@ -83,3 +83,8 @@ The system will be considered successful if it achieves:
 • Local deployment for academic scope
 • Limited authentication layer
 • Prototype-level infrastructure
+
+📌 User Stories
+
+This project follows an Agile approach with 25 defined user stories
+managed through GitHub Issues.
