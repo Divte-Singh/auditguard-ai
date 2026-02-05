@@ -1,0 +1,1000 @@
+employee_id,employee_name,department,expense_date,expense_category,expense_description,expense_amount-usd,merchant,day_of_week,hour_of_day,leading_digit,risk_score,flags,trust_score,is_auto_approved
+E-1068,Chloe Dubois,Marketing,2023-06-22,Meals,Team lunch after campaign meeting.,118.42,Team,Thursday,0,1,0,,85,True
+E-1066,Angela Müller,Procurement,2023-06-22,Other,Courier charges for urgent document delivery.,32.28,Courier,Thursday,0,3,0,,29,True
+E-1050,Anjali Patel,HR,2023-06-26,Other,Printing charges for onboarding materials.,17.9,Printing,Monday,0,1,0,,38,True
+E-1050,Anjali Patel,HR,2023-06-27,Other,Printing charges for onboarding materials.,15.93,Printing,Tuesday,0,1,0,,32,True
+E-1066,Angela Müller,Procurement,2023-07-02,Other,Courier charges for urgent document delivery.,38.39,Courier,Sunday,0,3,20,WEEKEND,31,False
+E-1068,Chloe Dubois,Marketing,2023-07-06,Meals,Team lunch after campaign meeting.,84.16,Team,Thursday,0,8,0,,87,True
+E-1087,Li Wei,IT,2023-07-06,Office Supplies,Purchase of USB drives for team backup.,61.7,Purchase,Thursday,0,6,0,,85,True
+E-1087,Li Wei,IT,2023-07-07,Office Supplies,Purchase of USB drives for team backup.,37.52,Purchase,Friday,0,3,0,,85,True
+E-1048,Lucas Costa,Logistics,2023-07-08,Other,Warehouse cleaning supplies.,21.0,Warehouse,Saturday,0,2,20,WEEKEND,80,False
+E-1050,Anjali Patel,HR,2023-07-09,Other,Printing charges for onboarding materials.,16.39,Printing,Sunday,0,1,60,"WEEKEND,DUPLICATE",33,False
+E-1068,Chloe Dubois,Marketing,2023-07-10,Meals,Team lunch after campaign meeting.,104.66,Team,Monday,0,1,0,,87,True
+E-1066,Angela Müller,Procurement,2023-07-11,Other,Courier charges for urgent document delivery.,38.02,Courier,Tuesday,0,3,40,DUPLICATE,20,False
+E-1087,Li Wei,IT,2023-07-12,Office Supplies,Purchase of USB drives for team backup.,53.95,Purchase,Wednesday,0,5,0,,85,True
+E-1046,Johan van Dyk,Sales,2023-07-14,Meals,Lunch meeting with potential client.,59.34,Lunch,Friday,0,5,0,,85,True
+E-1068,Chloe Dubois,Marketing,2023-07-14,Meals,Team lunch after campaign meeting.,127.62,Team,Friday,0,1,0,,87,True
+E-1045,Fatima Al Farsi,Marketing,2023-07-16,Entertainment,Event passes for industry expo in Dubai.,1463.96,Event,Sunday,0,1,20,WEEKEND,80,False
+E-1087,Li Wei,IT,2023-07-16,Office Supplies,Purchase of USB drives for team backup.,45.68,Purchase,Sunday,0,4,20,WEEKEND,80,False
+E-1059,Priya Sharma,Finance,2023-07-18,Office Supplies,Bulk order of ledger books and calculators.,206.82,Bulk,Tuesday,0,2,0,,85,True
+E-1068,Chloe Dubois,Marketing,2023-07-19,Meals,Team lunch after campaign meeting.,118.9,Team,Wednesday,0,1,40,DUPLICATE,75,False
+E-1045,Fatima Al Farsi,Marketing,2023-07-19,Entertainment,Event passes for industry expo in Dubai.,1157.19,Event,Wednesday,0,1,0,,80,True
+E-1068,Chloe Dubois,Marketing,2023-07-19,Meals,Team lunch after campaign meeting.,118.9,Team,Wednesday,0,1,70,"DUPLICATE,SPLIT",55,False
+E-1045,Fatima Al Farsi,Marketing,2023-07-19,Entertainment,Event passes for industry expo in Dubai.,1157.19,Event,Wednesday,0,1,70,"DUPLICATE,SPLIT",60,False
+E-1095,Katarina Ivanova,HR,2023-07-20,Training,Registration for HR compliance workshop.,96.68,Registration,Thursday,0,9,0,,85,True
+E-1048,Lucas Costa,Logistics,2023-07-21,Other,Warehouse cleaning supplies.,21.62,Warehouse,Friday,0,2,0,,82,True
+E-1083,Takashi Ito,R&D,2023-07-22,Training,Online course registration for AI development.,215.48,Online,Saturday,0,2,20,WEEKEND,80,False
+E-1087,Li Wei,IT,2023-07-22,Office Supplies,Purchase of USB drives for team backup.,54.29,Purchase,Saturday,0,5,60,"WEEKEND,DUPLICATE",63,False
+E-1083,Takashi Ito,R&D,2023-07-22,Training,Online course registration for AI development.,215.48,Online,Saturday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1066,Angela Müller,Procurement,2023-07-24,Other,Courier charges for urgent document delivery.,27.46,Courier,Monday,0,2,0,,26,True
+E-1066,Angela Müller,Procurement,2023-07-24,Other,Courier charges for urgent document delivery.,27.46,Courier,Monday,0,2,70,"DUPLICATE,SPLIT",35,False
+E-1102,Kim Minseo,Legal,2023-07-24,Meals,Business lunch with external legal counsel.,70.36,Business,Monday,0,7,0,,85,True
+E-1055,Samuel Okoro,Sales,2023-07-25,Travel,Flight ticket for client meeting in Cape Town.,599.01,Flight,Tuesday,0,5,0,,85,True
+E-1108,Santiago Rojas,Logistics,2023-07-25,Other,Parking fees at distribution center.,17.27,Parking,Tuesday,0,1,0,,85,True
+E-1095,Katarina Ivanova,HR,2023-07-25,Training,Registration for HR compliance workshop.,106.36,Registration,Tuesday,0,1,0,,85,True
+E-1095,Katarina Ivanova,HR,2023-07-25,Training,Registration for HR compliance workshop.,106.36,Registration,Tuesday,0,1,70,"DUPLICATE,SPLIT",65,False
+E-1055,Samuel Okoro,Sales,2023-07-25,Travel,Flight ticket for client meeting in Cape Town.,599.01,Flight,Tuesday,0,5,70,"DUPLICATE,SPLIT",65,False
+E-1055,Samuel Okoro,Sales,2023-07-25,Travel,Flight ticket for client meeting in Cape Town.,599.01,Flight,Tuesday,0,5,70,"DUPLICATE,SPLIT",45,False
+E-1108,Santiago Rojas,Logistics,2023-07-25,Other,Parking fees at distribution center.,17.27,Parking,Tuesday,0,1,70,"DUPLICATE,SPLIT",65,False
+E-1087,Li Wei,IT,2023-07-27,Office Supplies,Purchase of USB drives for team backup.,57.64,Purchase,Thursday,0,5,0,,63,True
+E-1048,Lucas Costa,Logistics,2023-07-30,Other,Warehouse cleaning supplies.,31.96,Warehouse,Sunday,0,3,20,WEEKEND,77,False
+E-1043,Emily Carter,Sales,2023-07-30,Travel,Mileage reimbursement for client visits.,104.42,Mileage,Sunday,0,1,20,WEEKEND,80,False
+E-1102,Kim Minseo,Legal,2023-08-02,Meals,Business lunch with external legal counsel.,85.67,Business,Wednesday,0,8,0,,85,True
+E-1055,Samuel Okoro,Sales,2023-08-03,Travel,Flight ticket for client meeting in Cape Town.,719.68,Flight,Thursday,0,7,0,,45,True
+E-1043,Emily Carter,Sales,2023-08-03,Travel,Mileage reimbursement for client visits.,70.89,Mileage,Thursday,0,7,0,,80,True
+E-1047,Jessica Müller,Sales,2023-08-05,Travel,Train ticket for client meeting in Berlin.,60.49,Train,Saturday,0,6,20,WEEKEND,80,False
+E-1047,Jessica Müller,Sales,2023-08-05,Travel,Train ticket for client meeting in Berlin.,60.49,Train,Saturday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1083,Takashi Ito,R&D,2023-08-05,Training,Online course registration for AI development.,156.2,Online,Saturday,0,1,20,WEEKEND,50,False
+E-1047,Jessica Müller,Sales,2023-08-05,Travel,Train ticket for client meeting in Berlin.,60.49,Train,Saturday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",30,False
+E-1083,Takashi Ito,R&D,2023-08-05,Training,Online course registration for AI development.,156.2,Online,Saturday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",25,False
+E-1083,Takashi Ito,R&D,2023-08-05,Training,Online course registration for AI development.,156.2,Online,Saturday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1095,Katarina Ivanova,HR,2023-08-06,Training,Registration for HR compliance workshop.,101.08,Registration,Sunday,0,1,20,WEEKEND,60,False
+E-1066,Angela Müller,Procurement,2023-08-06,Other,Courier charges for urgent document delivery.,27.71,Courier,Sunday,0,2,60,"WEEKEND,DUPLICATE",25,False
+E-1055,Samuel Okoro,Sales,2023-08-07,Travel,Flight ticket for client meeting in Cape Town.,575.72,Flight,Monday,0,5,0,,45,True
+E-1043,Emily Carter,Sales,2023-08-09,Travel,Mileage reimbursement for client visits.,83.57,Mileage,Wednesday,0,8,0,,80,True
+E-1087,Li Wei,IT,2023-08-09,Office Supplies,Purchase of USB drives for team backup.,47.19,Purchase,Wednesday,0,4,0,,65,True
+E-1047,Jessica Müller,Sales,2023-08-09,Travel,Train ticket for client meeting in Berlin.,76.42,Train,Wednesday,0,7,0,,30,True
+E-1043,Emily Carter,Sales,2023-08-09,Travel,Mileage reimbursement for client visits.,83.57,Mileage,Wednesday,0,8,70,"DUPLICATE,SPLIT",60,False
+E-1047,Jessica Müller,Sales,2023-08-09,Travel,Train ticket for client meeting in Berlin.,76.42,Train,Wednesday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1043,Emily Carter,Sales,2023-08-09,Travel,Mileage reimbursement for client visits.,83.57,Mileage,Wednesday,0,8,70,"DUPLICATE,SPLIT",40,False
+E-1043,Emily Carter,Sales,2023-08-09,Travel,Mileage reimbursement for client visits.,83.57,Mileage,Wednesday,0,8,70,"DUPLICATE,SPLIT",20,False
+E-1047,Jessica Müller,Sales,2023-08-09,Travel,Train ticket for client meeting in Berlin.,76.42,Train,Wednesday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1047,Jessica Müller,Sales,2023-08-09,Travel,Train ticket for client meeting in Berlin.,76.42,Train,Wednesday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1055,Samuel Okoro,Sales,2023-08-11,Travel,Flight ticket for client meeting in Cape Town.,622.01,Flight,Friday,0,6,0,,45,True
+E-1048,Lucas Costa,Logistics,2023-08-12,Other,Warehouse cleaning supplies.,25.1,Warehouse,Saturday,0,2,20,WEEKEND,72,False
+E-1087,Li Wei,IT,2023-08-13,Office Supplies,Purchase of USB drives for team backup.,48.9,Purchase,Sunday,0,4,20,WEEKEND,60,False
+E-1072,Zhang Wei,Engineering,2023-08-13,Office Supplies,Purchased high-speed HDMI cables for projectors.,155.07,Purchased,Sunday,0,1,20,WEEKEND,32,False
+E-1087,Li Wei,IT,2023-08-13,Office Supplies,Purchase of USB drives for team backup.,48.9,Purchase,Sunday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",35,False
+E-1102,Kim Minseo,Legal,2023-08-13,Meals,Business lunch with external legal counsel.,79.2,Business,Sunday,0,7,20,WEEKEND,80,False
+E-1046,Johan van Dyk,Sales,2023-08-13,Meals,Lunch meeting with potential client.,57.66,Lunch,Sunday,0,5,20,WEEKEND,80,False
+E-1102,Kim Minseo,Legal,2023-08-13,Meals,Business lunch with external legal counsel.,79.2,Business,Sunday,0,7,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1046,Johan van Dyk,Sales,2023-08-13,Meals,Lunch meeting with potential client.,57.66,Lunch,Sunday,0,5,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1095,Katarina Ivanova,HR,2023-08-13,Training,Registration for HR compliance workshop.,100.26,Registration,Sunday,0,1,20,WEEKEND,55,False
+E-1049,Elisabeth Schwarz,Legal,2023-08-14,Entertainment,Tickets to legal conference networking event.,380.89,Tickets,Monday,0,3,0,,85,True
+E-1068,Chloe Dubois,Marketing,2023-08-14,Meals,Team lunch after campaign meeting.,108.2,Team,Monday,0,1,0,,58,True
+E-1095,Katarina Ivanova,HR,2023-08-18,Training,Registration for HR compliance workshop.,118.34,Registration,Friday,0,1,0,,55,True
+E-1043,Emily Carter,Sales,2023-08-21,Travel,Mileage reimbursement for client visits.,83.59,Mileage,Monday,0,8,40,DUPLICATE,20,False
+E-1068,Chloe Dubois,Marketing,2023-08-23,Meals,Team lunch after campaign meeting.,125.8,Team,Wednesday,0,1,0,,58,True
+E-1046,Johan van Dyk,Sales,2023-08-25,Meals,Lunch meeting with potential client.,54.34,Lunch,Friday,0,5,0,,57,True
+E-1046,Johan van Dyk,Sales,2023-08-27,Meals,Lunch meeting with potential client.,69.79,Lunch,Sunday,0,6,20,WEEKEND,52,False
+E-1102,Kim Minseo,Legal,2023-08-27,Meals,Business lunch with external legal counsel.,73.39,Business,Sunday,0,7,20,WEEKEND,50,False
+E-1083,Takashi Ito,R&D,2023-08-28,Training,Online course registration for AI development.,190.08,Online,Monday,0,1,0,,23,True
+E-1108,Santiago Rojas,Logistics,2023-08-30,Other,Parking fees at distribution center.,16.29,Parking,Wednesday,0,1,0,,68,True
+E-1087,Li Wei,IT,2023-08-30,Office Supplies,Purchase of USB drives for team backup.,56.67,Purchase,Wednesday,0,5,0,,38,True
+E-1083,Takashi Ito,R&D,2023-08-31,Training,Online course registration for AI development.,190.29,Online,Thursday,0,1,40,DUPLICATE,20,False
+E-1102,Kim Minseo,Legal,2023-09-02,Meals,Business lunch with external legal counsel.,79.16,Business,Saturday,0,7,60,"WEEKEND,DUPLICATE",33,False
+E-1068,Chloe Dubois,Marketing,2023-09-03,Meals,Team lunch after campaign meeting.,115.94,Team,Sunday,0,1,20,WEEKEND,53,False
+E-1095,Katarina Ivanova,HR,2023-09-04,Training,Registration for HR compliance workshop.,111.96,Registration,Monday,0,1,0,,58,True
+E-1091,Sophie Tremblay,Marketing,2023-09-06,Entertainment,Hosted client dinner at Le Gourmet.,280.02,Hosted,Wednesday,0,2,0,,85,True
+E-1059,Priya Sharma,Finance,2023-09-07,Office Supplies,Bulk order of ledger books and calculators.,218.92,Bulk,Thursday,0,2,0,,88,True
+E-1047,Jessica Müller,Sales,2023-09-07,Travel,Train ticket for client meeting in Berlin.,64.94,Train,Thursday,0,6,0,,23,True
+E-1049,Elisabeth Schwarz,Legal,2023-09-07,Entertainment,Tickets to legal conference networking event.,329.93,Tickets,Thursday,0,3,0,,88,True
+E-1047,Jessica Müller,Sales,2023-09-07,Travel,Train ticket for client meeting in Berlin.,63.03,Train,Thursday,0,6,30,SPLIT,20,False
+E-1048,Lucas Costa,Logistics,2023-09-07,Other,Warehouse cleaning supplies.,26.07,Warehouse,Thursday,0,2,0,,75,True
+E-1102,Kim Minseo,Legal,2023-09-08,Meals,Business lunch with external legal counsel.,72.71,Business,Friday,0,7,0,,33,True
+E-1108,Santiago Rojas,Logistics,2023-09-09,Other,Parking fees at distribution center.,15.68,Parking,Saturday,0,1,20,WEEKEND,63,False
+E-1102,Kim Minseo,Legal,2023-09-09,Meals,Business lunch with external legal counsel.,92.12,Business,Saturday,0,9,20,WEEKEND,28,False
+E-1055,Samuel Okoro,Sales,2023-09-09,Travel,Flight ticket for client meeting in Cape Town.,585.04,Flight,Saturday,0,5,20,WEEKEND,40,False
+E-1049,Elisabeth Schwarz,Legal,2023-09-10,Entertainment,Tickets to legal conference networking event.,376.7,Tickets,Sunday,0,3,20,WEEKEND,83,False
+E-1048,Lucas Costa,Logistics,2023-09-11,Other,Warehouse cleaning supplies.,27.79,Warehouse,Monday,0,2,0,,75,True
+E-1087,Li Wei,IT,2023-09-12,Office Supplies,Purchase of USB drives for team backup.,51.44,Purchase,Tuesday,0,5,0,,40,True
+E-1083,Takashi Ito,R&D,2023-09-12,Training,Online course registration for AI development.,183.14,Online,Tuesday,0,1,0,,22,True
+E-1068,Chloe Dubois,Marketing,2023-09-14,Meals,Team lunch after campaign meeting.,133.7,Team,Thursday,0,1,0,,55,True
+E-1059,Priya Sharma,Finance,2023-09-15,Office Supplies,Bulk order of ledger books and calculators.,265.79,Bulk,Friday,0,2,0,,88,True
+E-1091,Sophie Tremblay,Marketing,2023-09-16,Entertainment,Hosted client dinner at Le Gourmet.,349.31,Hosted,Saturday,0,3,20,WEEKEND,80,False
+E-1043,Emily Carter,Sales,2023-09-16,Travel,Mileage reimbursement for client visits.,96.25,Mileage,Saturday,0,9,20,WEEKEND,20,False
+E-1055,Samuel Okoro,Sales,2023-09-17,Travel,Flight ticket for client meeting in Cape Town.,568.09,Flight,Sunday,0,5,20,WEEKEND,35,False
+E-1095,Katarina Ivanova,HR,2023-09-17,Training,Registration for HR compliance workshop.,105.01,Registration,Sunday,0,1,20,WEEKEND,53,False
+E-1043,Emily Carter,Sales,2023-09-17,Travel,Mileage reimbursement for client visits.,64.48,Mileage,Sunday,0,6,20,WEEKEND,20,False
+E-1083,Takashi Ito,R&D,2023-09-18,Training,Online course registration for AI development.,224.16,Online,Monday,0,2,0,,22,True
+E-1059,Priya Sharma,Finance,2023-09-19,Office Supplies,Bulk order of ledger books and calculators.,241.08,Bulk,Tuesday,0,2,0,,88,True
+E-1095,Katarina Ivanova,HR,2023-09-19,Training,Registration for HR compliance workshop.,93.45,Registration,Tuesday,0,9,0,,53,True
+E-1083,Takashi Ito,R&D,2023-09-19,Training,Online course registration for AI development.,197.57,Online,Tuesday,0,1,0,,22,True
+E-1047,Jessica Müller,Sales,2023-09-20,Travel,Train ticket for client meeting in Berlin.,59.24,Train,Wednesday,0,5,0,,22,True
+E-1068,Chloe Dubois,Marketing,2023-09-22,Meals,Team lunch after campaign meeting.,103.92,Team,Friday,0,1,0,,55,True
+E-1066,Angela Müller,Procurement,2023-09-22,Other,Courier charges for urgent document delivery.,31.97,Courier,Friday,0,3,40,DUPLICATE,39,False
+E-1095,Katarina Ivanova,HR,2023-09-22,Training,Registration for HR compliance workshop.,92.43,Registration,Friday,0,9,0,,53,True
+E-1068,Chloe Dubois,Marketing,2023-09-22,Meals,Team lunch after campaign meeting.,103.92,Team,Friday,0,1,70,"DUPLICATE,SPLIT",35,False
+E-1059,Priya Sharma,Finance,2023-09-22,Office Supplies,Bulk order of ledger books and calculators.,247.52,Bulk,Friday,0,2,0,,88,True
+E-1068,Chloe Dubois,Marketing,2023-09-22,Meals,Team lunch after campaign meeting.,103.92,Team,Friday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1066,Angela Müller,Procurement,2023-09-22,Other,Courier charges for urgent document delivery.,31.97,Courier,Friday,0,3,70,"DUPLICATE,SPLIT",29,False
+E-1066,Angela Müller,Procurement,2023-09-22,Other,Courier charges for urgent document delivery.,31.97,Courier,Friday,0,3,70,"DUPLICATE,SPLIT",26,False
+E-1043,Emily Carter,Sales,2023-09-23,Travel,Mileage reimbursement for client visits.,80.9,Mileage,Saturday,0,8,20,WEEKEND,20,False
+E-1059,Priya Sharma,Finance,2023-09-23,Office Supplies,Bulk order of ledger books and calculators.,245.45,Bulk,Saturday,0,2,20,WEEKEND,83,False
+E-1091,Sophie Tremblay,Marketing,2023-09-24,Entertainment,Hosted client dinner at Le Gourmet.,269.81,Hosted,Sunday,0,2,20,WEEKEND,75,False
+E-1072,Zhang Wei,Engineering,2023-09-24,Office Supplies,Purchased high-speed HDMI cables for projectors.,130.05,Purchased,Sunday,0,1,20,WEEKEND,23,False
+E-1091,Sophie Tremblay,Marketing,2023-09-24,Entertainment,Hosted client dinner at Le Gourmet.,269.81,Hosted,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",50,False
+E-1072,Zhang Wei,Engineering,2023-09-25,Office Supplies,Purchased high-speed HDMI cables for projectors.,123.48,Purchased,Monday,0,1,0,,25,True
+E-1025,Tarek El-Sayed,Sales,2023-09-25,Travel,Domestic flight for client meeting in Cairo.,226.25,Domestic,Monday,0,2,0,,85,True
+E-1083,Takashi Ito,R&D,2023-09-26,Training,Online course registration for AI development.,233.02,Online,Tuesday,0,2,0,,22,True
+E-1072,Zhang Wei,Engineering,2023-09-26,Office Supplies,Purchased high-speed HDMI cables for projectors.,112.98,Purchased,Tuesday,0,1,0,,28,True
+E-1047,Jessica Müller,Sales,2023-09-27,Travel,Train ticket for client meeting in Berlin.,58.05,Train,Wednesday,0,5,0,,22,True
+E-1059,Priya Sharma,Finance,2023-09-28,Office Supplies,Bulk order of ledger books and calculators.,277.05,Bulk,Thursday,0,2,0,,83,True
+E-1055,Samuel Okoro,Sales,2023-09-28,Travel,Flight ticket for client meeting in Cape Town.,726.24,Flight,Thursday,0,7,0,,37,True
+E-1087,Li Wei,IT,2023-09-28,Office Supplies,Purchase of USB drives for team backup.,63.12,Purchase,Thursday,0,6,0,,43,True
+E-1091,Sophie Tremblay,Marketing,2023-09-28,Entertainment,Hosted client dinner at Le Gourmet.,326.32,Hosted,Thursday,0,3,0,,50,True
+E-1091,Sophie Tremblay,Marketing,2023-09-29,Entertainment,Hosted client dinner at Le Gourmet.,261.86,Hosted,Friday,0,2,0,,50,True
+E-1043,Emily Carter,Sales,2023-09-29,Travel,Mileage reimbursement for client visits.,80.13,Mileage,Friday,0,8,0,,20,True
+E-1091,Sophie Tremblay,Marketing,2023-09-30,Entertainment,Hosted client dinner at Le Gourmet.,360.51,Hosted,Saturday,0,3,20,WEEKEND,45,False
+E-1043,Emily Carter,Sales,2023-09-30,Travel,Mileage reimbursement for client visits.,95.93,Mileage,Saturday,0,9,60,"WEEKEND,DUPLICATE",20,False
+E-1050,Anjali Patel,HR,2023-09-30,Other,Printing charges for onboarding materials.,19.99,Printing,Saturday,0,1,20,WEEKEND,22,False
+E-1043,Emily Carter,Sales,2023-10-03,Travel,Mileage reimbursement for client visits.,67.83,Mileage,Tuesday,0,6,0,,20,True
+E-1050,Anjali Patel,HR,2023-10-03,Other,Printing charges for onboarding materials.,16.29,Printing,Tuesday,0,1,40,DUPLICATE,31,False
+E-1050,Anjali Patel,HR,2023-10-03,Other,Printing charges for onboarding materials.,16.67,Printing,Tuesday,0,1,70,"DUPLICATE,SPLIT",23,False
+E-1043,Emily Carter,Sales,2023-10-03,Travel,Mileage reimbursement for client visits.,80.82,Mileage,Tuesday,0,8,40,DUPLICATE,20,False
+E-1050,Anjali Patel,HR,2023-10-05,Other,Printing charges for onboarding materials.,12.97,Printing,Thursday,0,1,0,,38,True
+E-1083,Takashi Ito,R&D,2023-10-05,Training,Online course registration for AI development.,168.21,Online,Thursday,0,1,0,,22,True
+E-1050,Anjali Patel,HR,2023-10-05,Other,Printing charges for onboarding materials.,14.69,Printing,Thursday,0,1,30,SPLIT,29,False
+E-1095,Katarina Ivanova,HR,2023-10-06,Training,Registration for HR compliance workshop.,89.49,Registration,Friday,0,8,0,,55,True
+E-1091,Sophie Tremblay,Marketing,2023-10-06,Entertainment,Hosted client dinner at Le Gourmet.,366.36,Hosted,Friday,0,3,0,,45,True
+E-1046,Johan van Dyk,Sales,2023-10-07,Meals,Lunch meeting with potential client.,50.11,Lunch,Saturday,0,5,20,WEEKEND,47,False
+E-1025,Tarek El-Sayed,Sales,2023-10-08,Travel,Domestic flight for client meeting in Cairo.,217.84,Domestic,Sunday,0,2,20,WEEKEND,80,False
+E-1047,Jessica Müller,Sales,2023-10-08,Travel,Train ticket for client meeting in Berlin.,62.28,Train,Sunday,0,6,20,WEEKEND,20,False
+E-1072,Zhang Wei,Engineering,2023-10-09,Office Supplies,Purchased high-speed HDMI cables for projectors.,149.99,Purchased,Monday,0,1,0,,34,True
+E-1059,Priya Sharma,Finance,2023-10-09,Office Supplies,Bulk order of ledger books and calculators.,255.46,Bulk,Monday,0,2,0,,85,True
+E-1046,Johan van Dyk,Sales,2023-10-10,Meals,Lunch meeting with potential client.,61.58,Lunch,Tuesday,0,6,0,,47,True
+E-1050,Anjali Patel,HR,2023-10-11,Other,Printing charges for onboarding materials.,16.73,Printing,Wednesday,0,1,40,DUPLICATE,31,False
+E-1072,Zhang Wei,Engineering,2023-10-11,Office Supplies,Purchased high-speed HDMI cables for projectors.,139.72,Purchased,Wednesday,0,1,0,,24,True
+E-1048,Lucas Costa,Logistics,2023-10-11,Other,Warehouse cleaning supplies.,20.85,Warehouse,Wednesday,0,2,40,DUPLICATE,63,False
+E-1050,Anjali Patel,HR,2023-10-11,Other,Printing charges for onboarding materials.,14.98,Printing,Wednesday,0,1,70,"DUPLICATE,SPLIT",29,False
+E-1102,Kim Minseo,Legal,2023-10-12,Meals,Business lunch with external legal counsel.,83.79,Business,Thursday,0,8,0,,31,True
+E-1072,Zhang Wei,Engineering,2023-10-12,Office Supplies,Purchased high-speed HDMI cables for projectors.,146.16,Purchased,Thursday,0,1,0,,33,True
+E-1091,Sophie Tremblay,Marketing,2023-10-14,Entertainment,Hosted client dinner at Le Gourmet.,313.12,Hosted,Saturday,0,3,20,WEEKEND,40,False
+E-1091,Sophie Tremblay,Marketing,2023-10-14,Entertainment,Hosted client dinner at Le Gourmet.,300.66,Hosted,Saturday,0,3,20,WEEKEND,35,False
+E-1068,Chloe Dubois,Marketing,2023-10-14,Meals,Team lunch after campaign meeting.,93.53,Team,Saturday,0,9,20,WEEKEND,20,False
+E-1059,Priya Sharma,Finance,2023-10-15,Office Supplies,Bulk order of ledger books and calculators.,246.19,Bulk,Sunday,0,2,20,WEEKEND,80,False
+E-1095,Katarina Ivanova,HR,2023-10-15,Training,Registration for HR compliance workshop.,114.94,Registration,Sunday,0,1,20,WEEKEND,50,False
+E-1050,Anjali Patel,HR,2023-10-15,Other,Printing charges for onboarding materials.,15.23,Printing,Sunday,0,1,60,"WEEKEND,DUPLICATE",31,False
+E-1043,Emily Carter,Sales,2023-10-17,Travel,Mileage reimbursement for client visits.,78.29,Mileage,Tuesday,0,7,0,,22,True
+E-1050,Anjali Patel,HR,2023-10-17,Other,Printing charges for onboarding materials.,20.11,Printing,Tuesday,0,2,40,DUPLICATE,27,False
+E-1049,Elisabeth Schwarz,Legal,2023-10-17,Entertainment,Tickets to legal conference networking event.,615.11,Tickets,Tuesday,0,6,0,,86,True
+E-1083,Takashi Ito,R&D,2023-10-18,Training,Online course registration for AI development.,278.89,Online,Wednesday,0,2,0,,24,True
+E-1050,Anjali Patel,HR,2023-10-18,Other,Printing charges for onboarding materials.,13.23,Printing,Wednesday,0,1,40,DUPLICATE,28,False
+E-1047,Jessica Müller,Sales,2023-10-19,Travel,Train ticket for client meeting in Berlin.,74.57,Train,Thursday,0,7,0,,22,True
+E-1050,Anjali Patel,HR,2023-10-20,Other,Printing charges for onboarding materials.,17.7,Printing,Friday,0,1,40,DUPLICATE,38,False
+E-1045,Fatima Al Farsi,Marketing,2023-10-20,Entertainment,Event passes for industry expo in Dubai.,1125.72,Event,Friday,0,1,0,,63,True
+E-1043,Emily Carter,Sales,2023-10-22,Travel,Mileage reimbursement for client visits.,78.52,Mileage,Sunday,0,7,60,"WEEKEND,DUPLICATE",20,False
+E-1087,Li Wei,IT,2023-10-22,Office Supplies,Purchase of USB drives for team backup.,41.52,Purchase,Sunday,0,4,20,WEEKEND,38,False
+E-1046,Johan van Dyk,Sales,2023-10-22,Meals,Lunch meeting with potential client.,52.38,Lunch,Sunday,0,5,20,WEEKEND,42,False
+E-1072,Zhang Wei,Engineering,2023-10-23,Office Supplies,Purchased high-speed HDMI cables for projectors.,159.95,Purchased,Monday,0,1,0,,37,True
+E-1049,Elisabeth Schwarz,Legal,2023-10-23,Entertainment,Tickets to legal conference networking event.,444.65,Tickets,Monday,0,4,0,,86,True
+E-1083,Takashi Ito,R&D,2023-10-24,Training,Online course registration for AI development.,224.29,Online,Tuesday,0,2,40,DUPLICATE,20,False
+E-1102,Kim Minseo,Legal,2023-10-24,Meals,Business lunch with external legal counsel.,80.7,Business,Tuesday,0,8,0,,33,True
+E-1045,Fatima Al Farsi,Marketing,2023-10-24,Entertainment,Event passes for industry expo in Dubai.,1781.74,Event,Tuesday,0,1,0,,63,True
+E-1048,Lucas Costa,Logistics,2023-10-25,Other,Warehouse cleaning supplies.,23.69,Warehouse,Wednesday,0,2,0,,65,True
+E-1102,Kim Minseo,Legal,2023-10-25,Meals,Business lunch with external legal counsel.,76.95,Business,Wednesday,0,7,0,,33,True
+E-1046,Johan van Dyk,Sales,2023-10-25,Meals,Lunch meeting with potential client.,51.12,Lunch,Wednesday,0,5,0,,42,True
+E-1048,Lucas Costa,Logistics,2023-10-25,Other,Warehouse cleaning supplies.,23.69,Warehouse,Wednesday,0,2,70,"DUPLICATE,SPLIT",45,False
+E-1091,Sophie Tremblay,Marketing,2023-10-25,Entertainment,Hosted client dinner at Le Gourmet.,328.57,Hosted,Wednesday,0,3,0,,37,True
+E-1048,Lucas Costa,Logistics,2023-10-25,Other,Warehouse cleaning supplies.,23.69,Warehouse,Wednesday,0,2,70,"DUPLICATE,SPLIT",25,False
+E-1047,Jessica Müller,Sales,2023-10-25,Travel,Train ticket for client meeting in Berlin.,80.37,Train,Wednesday,0,8,0,,22,True
+E-1045,Fatima Al Farsi,Marketing,2023-10-25,Entertainment,Event passes for industry expo in Dubai.,1191.08,Event,Wednesday,0,1,0,,63,True
+E-1045,Fatima Al Farsi,Marketing,2023-10-25,Entertainment,Event passes for industry expo in Dubai.,1191.08,Event,Wednesday,0,1,70,"DUPLICATE,SPLIT",43,False
+E-1102,Kim Minseo,Legal,2023-10-25,Meals,Business lunch with external legal counsel.,76.95,Business,Wednesday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1091,Sophie Tremblay,Marketing,2023-10-25,Entertainment,Hosted client dinner at Le Gourmet.,328.57,Hosted,Wednesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1048,Lucas Costa,Logistics,2023-10-26,Other,Warehouse cleaning supplies.,20.94,Warehouse,Thursday,0,2,40,DUPLICATE,20,False
+E-1059,Priya Sharma,Finance,2023-10-26,Office Supplies,Bulk order of ledger books and calculators.,271.52,Bulk,Thursday,0,2,0,,82,True
+E-1059,Priya Sharma,Finance,2023-10-26,Office Supplies,Bulk order of ledger books and calculators.,261.76,Bulk,Thursday,0,2,0,,82,True
+E-1045,Fatima Al Farsi,Marketing,2023-10-26,Entertainment,Event passes for industry expo in Dubai.,1105.84,Event,Thursday,0,1,0,,43,True
+E-1083,Takashi Ito,R&D,2023-10-27,Training,Online course registration for AI development.,283.6,Online,Friday,0,2,0,,20,True
+E-1043,Emily Carter,Sales,2023-10-27,Travel,Mileage reimbursement for client visits.,96.65,Mileage,Friday,0,9,40,DUPLICATE,20,False
+E-1055,Samuel Okoro,Sales,2023-10-28,Travel,Flight ticket for client meeting in Cape Town.,542.37,Flight,Saturday,0,5,20,WEEKEND,32,False
+E-1083,Takashi Ito,R&D,2023-10-28,Training,Online course registration for AI development.,219.63,Online,Saturday,0,2,20,WEEKEND,20,False
+E-1087,Li Wei,IT,2023-10-28,Office Supplies,Purchase of USB drives for team backup.,49.51,Purchase,Saturday,0,4,20,WEEKEND,33,False
+E-1025,Tarek El-Sayed,Sales,2023-10-28,Travel,Domestic flight for client meeting in Cairo.,269.52,Domestic,Saturday,0,2,20,WEEKEND,75,False
+E-1087,Li Wei,IT,2023-10-28,Office Supplies,Purchase of USB drives for team backup.,49.51,Purchase,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1055,Samuel Okoro,Sales,2023-10-28,Travel,Flight ticket for client meeting in Cape Town.,542.37,Flight,Saturday,0,5,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1083,Takashi Ito,R&D,2023-10-28,Training,Online course registration for AI development.,261.89,Online,Saturday,0,2,20,WEEKEND,20,False
+E-1083,Takashi Ito,R&D,2023-10-28,Training,Online course registration for AI development.,219.63,Online,Saturday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1083,Takashi Ito,R&D,2023-10-28,Training,Online course registration for AI development.,219.63,Online,Saturday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1055,Samuel Okoro,Sales,2023-10-28,Travel,Flight ticket for client meeting in Cape Town.,542.37,Flight,Saturday,0,5,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1068,Chloe Dubois,Marketing,2023-10-29,Meals,Team lunch after campaign meeting.,97.42,Team,Sunday,0,9,20,WEEKEND,20,False
+E-1102,Kim Minseo,Legal,2023-10-30,Meals,Business lunch with external legal counsel.,77.22,Business,Monday,0,7,40,DUPLICATE,20,False
+E-1072,Zhang Wei,Engineering,2023-10-30,Office Supplies,Purchased high-speed HDMI cables for projectors.,113.66,Purchased,Monday,0,1,0,,34,True
+E-1045,Fatima Al Farsi,Marketing,2023-10-31,Entertainment,Event passes for industry expo in Dubai.,1386.51,Event,Tuesday,0,1,0,,43,True
+E-1055,Samuel Okoro,Sales,2023-11-02,Travel,Flight ticket for client meeting in Cape Town.,546.64,Flight,Thursday,0,5,0,,20,True
+E-1055,Samuel Okoro,Sales,2023-11-02,Travel,Flight ticket for client meeting in Cape Town.,546.64,Flight,Thursday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1049,Elisabeth Schwarz,Legal,2023-11-02,Entertainment,Tickets to legal conference networking event.,483.15,Tickets,Thursday,0,4,0,,86,True
+E-1055,Samuel Okoro,Sales,2023-11-02,Travel,Flight ticket for client meeting in Cape Town.,546.64,Flight,Thursday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1049,Elisabeth Schwarz,Legal,2023-11-02,Entertainment,Tickets to legal conference networking event.,483.15,Tickets,Thursday,0,4,70,"DUPLICATE,SPLIT",66,False
+E-1049,Elisabeth Schwarz,Legal,2023-11-02,Entertainment,Tickets to legal conference networking event.,483.15,Tickets,Thursday,0,4,70,"DUPLICATE,SPLIT",46,False
+E-1048,Lucas Costa,Logistics,2023-11-03,Other,Warehouse cleaning supplies.,18.14,Warehouse,Friday,0,1,0,,20,True
+E-1045,Fatima Al Farsi,Marketing,2023-11-03,Entertainment,Event passes for industry expo in Dubai.,1439.39,Event,Friday,0,1,0,,43,True
+E-1059,Priya Sharma,Finance,2023-11-04,Office Supplies,Bulk order of ledger books and calculators.,309.35,Bulk,Saturday,0,3,20,WEEKEND,77,False
+E-1048,Lucas Costa,Logistics,2023-11-04,Other,Warehouse cleaning supplies.,21.42,Warehouse,Saturday,0,2,60,"WEEKEND,DUPLICATE",20,False
+E-1102,Kim Minseo,Legal,2023-11-04,Meals,Business lunch with external legal counsel.,86.26,Business,Saturday,0,8,20,WEEKEND,20,False
+E-1045,Fatima Al Farsi,Marketing,2023-11-05,Entertainment,Event passes for industry expo in Dubai.,1413.87,Event,Sunday,0,1,20,WEEKEND,38,False
+E-1102,Kim Minseo,Legal,2023-11-06,Meals,Business lunch with external legal counsel.,64.39,Business,Monday,0,6,0,,20,True
+E-1049,Elisabeth Schwarz,Legal,2023-11-06,Entertainment,Tickets to legal conference networking event.,588.25,Tickets,Monday,0,5,0,,46,True
+E-1048,Lucas Costa,Logistics,2023-11-06,Other,Warehouse cleaning supplies.,27.03,Warehouse,Monday,0,2,0,,20,True
+E-1095,Katarina Ivanova,HR,2023-11-07,Training,Registration for HR compliance workshop.,87.25,Registration,Tuesday,0,8,0,,53,True
+E-1032,Simone Martins,Procurement,2023-11-08,Office Supplies,Bulk pens and notepads for supplier meetings.,62.46,Bulk,Wednesday,0,6,0,,24,True
+E-1045,Fatima Al Farsi,Marketing,2023-11-09,Entertainment,Event passes for industry expo in Dubai.,1083.16,Event,Thursday,0,1,0,,38,True
+E-1045,Fatima Al Farsi,Marketing,2023-11-10,Entertainment,Event passes for industry expo in Dubai.,1296.09,Event,Friday,0,1,0,,38,True
+E-1095,Katarina Ivanova,HR,2023-11-12,Training,Registration for HR compliance workshop.,78.58,Registration,Sunday,0,7,20,WEEKEND,48,False
+E-1032,Simone Martins,Procurement,2023-11-12,Office Supplies,Bulk pens and notepads for supplier meetings.,76.02,Bulk,Sunday,0,7,20,WEEKEND,24,False
+E-1045,Fatima Al Farsi,Marketing,2023-11-12,Entertainment,Event passes for industry expo in Dubai.,1418.18,Event,Sunday,0,1,20,WEEKEND,33,False
+E-1049,Elisabeth Schwarz,Legal,2023-11-12,Entertainment,Tickets to legal conference networking event.,460.64,Tickets,Sunday,0,4,20,WEEKEND,41,False
+E-1044,Wei Chen,R&D,2023-11-13,Other,Lab equipment calibration fee.,305.78,Lab,Monday,0,3,0,,85,True
+E-1045,Fatima Al Farsi,Marketing,2023-11-16,Entertainment,Event passes for industry expo in Dubai.,1435.21,Event,Thursday,0,1,0,,33,True
+E-1032,Simone Martins,Procurement,2023-11-16,Office Supplies,Bulk pens and notepads for supplier meetings.,76.53,Bulk,Thursday,0,7,0,,27,True
+E-1025,Tarek El-Sayed,Sales,2023-11-17,Travel,Domestic flight for client meeting in Cairo.,195.7,Domestic,Friday,0,1,0,,78,True
+E-1025,Tarek El-Sayed,Sales,2023-11-18,Travel,Domestic flight for client meeting in Cairo.,251.23,Domestic,Saturday,0,2,20,WEEKEND,73,False
+E-1025,Tarek El-Sayed,Sales,2023-11-20,Travel,Domestic flight for client meeting in Cairo.,215.93,Domestic,Monday,0,2,0,,73,True
+E-1025,Tarek El-Sayed,Sales,2023-11-20,Travel,Domestic flight for client meeting in Cairo.,199.92,Domestic,Monday,0,1,0,,73,True
+E-1025,Tarek El-Sayed,Sales,2023-11-25,Travel,Domestic flight for client meeting in Cairo.,288.34,Domestic,Saturday,0,2,20,WEEKEND,68,False
+E-1014,Sandra Müller,Procurement,2023-11-25,Other,Mileage reimbursement for supplier site visit.,0.39,Mileage,Saturday,0,3,20,WEEKEND,80,False
+E-1032,Simone Martins,Procurement,2023-11-25,Office Supplies,Bulk pens and notepads for supplier meetings.,77.59,Bulk,Saturday,0,7,20,WEEKEND,34,False
+E-1025,Tarek El-Sayed,Sales,2023-11-27,Travel,Domestic flight for client meeting in Cairo.,221.83,Domestic,Monday,0,2,0,,68,True
+E-1005,Fatima Al Zahra,HR,2023-11-27,Training,Registration for online HR compliance course.,112.43,Registration,Monday,0,1,0,,85,True
+E-1045,Fatima Al Farsi,Marketing,2023-12-01,Entertainment,Event passes for industry expo in Dubai.,1416.53,Event,Friday,0,1,0,,36,True
+E-1044,Wei Chen,R&D,2023-12-01,Other,Lab equipment calibration fee.,270.96,Lab,Friday,0,2,0,,88,True
+E-1041,Henry Evans,IT,2023-12-03,Other,Cable replacement for server rack.,15.51,Cable,Sunday,0,1,20,WEEKEND,80,False
+E-1025,Tarek El-Sayed,Sales,2023-12-04,Travel,Domestic flight for client meeting in Cairo.,236.66,Domestic,Monday,0,2,0,,68,True
+E-1006,Lucas Fernandes,Procurement,2023-12-05,Office Supplies,Bulk paper purchase for Q1 procurement.,341.54,Bulk,Tuesday,0,3,0,,85,True
+E-1025,Tarek El-Sayed,Sales,2023-12-05,Travel,Domestic flight for client meeting in Cairo.,180.06,Domestic,Tuesday,0,1,0,,68,True
+E-1026,Maria De Souza,Procurement,2023-12-06,Office Supplies,Stationery purchase for procurement team.,47.0,Stationery,Wednesday,0,4,0,,85,True
+E-1028,Rohan Patel,IT,2023-12-06,Office Supplies,SSD upgrade for server maintenance.,196.02,SSD,Wednesday,0,1,0,,85,True
+E-1048,Danielle Dubois,Legal,2023-12-07,Entertainment,Theatre tickets for client entertainment.,168.85,Theatre,Thursday,0,1,0,,23,True
+E-1048,Danielle Dubois,Legal,2023-12-07,Entertainment,Theatre tickets for client entertainment.,169.12,Theatre,Thursday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1026,Maria De Souza,Procurement,2023-12-07,Office Supplies,Stationery purchase for procurement team.,56.47,Stationery,Thursday,0,5,0,,85,True
+E-1014,Sandra Müller,Procurement,2023-12-10,Other,Mileage reimbursement for supplier site visit.,0.41,Mileage,Sunday,0,4,60,"WEEKEND,DUPLICATE",63,False
+E-1019,Marina Petrova,Finance,2023-12-10,Office Supplies,Replacement printer ink cartridges.,47.12,Replacement,Sunday,0,4,20,WEEKEND,80,False
+E-1026,Maria De Souza,Procurement,2023-12-11,Office Supplies,Stationery purchase for procurement team.,44.3,Stationery,Monday,0,4,0,,85,True
+E-1025,Tarek El-Sayed,Sales,2023-12-11,Travel,Domestic flight for client meeting in Cairo.,216.39,Domestic,Monday,0,2,40,DUPLICATE,56,False
+E-1044,Wei Chen,R&D,2023-12-11,Other,Lab equipment calibration fee.,314.08,Lab,Monday,0,3,0,,88,True
+E-1027,Ahmed El Sayed,Logistics,2023-12-12,Travel,Hotel stay for logistics conference in Cairo.,440.8,Hotel,Tuesday,0,4,0,,32,True
+E-1028,Rohan Patel,IT,2023-12-13,Office Supplies,SSD upgrade for server maintenance.,215.16,SSD,Wednesday,0,2,0,,85,True
+E-1005,Fatima Al Zahra,HR,2023-12-13,Training,Registration for online HR compliance course.,107.5,Registration,Wednesday,0,1,0,,88,True
+E-1028,Rohan Patel,IT,2023-12-13,Office Supplies,SSD upgrade for server maintenance.,215.16,SSD,Wednesday,0,2,70,"DUPLICATE,SPLIT",65,False
+E-1005,Fatima Al Zahra,HR,2023-12-13,Training,Registration for online HR compliance course.,107.5,Registration,Wednesday,0,1,70,"DUPLICATE,SPLIT",68,False
+E-1005,Fatima Al Zahra,HR,2023-12-13,Training,Registration for online HR compliance course.,107.5,Registration,Wednesday,0,1,70,"DUPLICATE,SPLIT",48,False
+E-1028,Rohan Patel,IT,2023-12-13,Office Supplies,SSD upgrade for server maintenance.,215.16,SSD,Wednesday,0,2,70,"DUPLICATE,SPLIT",45,False
+E-1028,Rohan Patel,IT,2023-12-13,Office Supplies,SSD upgrade for server maintenance.,215.4,SSD,Wednesday,0,2,70,"DUPLICATE,SPLIT",25,False
+E-1019,Marina Petrova,Finance,2023-12-14,Office Supplies,Replacement printer ink cartridges.,38.82,Replacement,Thursday,0,3,0,,80,True
+E-1041,Henry Evans,IT,2023-12-14,Other,Cable replacement for server rack.,14.58,Cable,Thursday,0,1,0,,82,True
+E-1041,Henry Evans,IT,2023-12-14,Other,Cable replacement for server rack.,14.58,Cable,Thursday,0,1,70,"DUPLICATE,SPLIT",62,False
+E-1026,Maria De Souza,Procurement,2023-12-15,Office Supplies,Stationery purchase for procurement team.,48.39,Stationery,Friday,0,4,0,,85,True
+E-1041,Henry Evans,IT,2023-12-16,Other,Cable replacement for server rack.,20.04,Cable,Saturday,0,2,20,WEEKEND,57,False
+E-1041,Henry Evans,IT,2023-12-16,Other,Cable replacement for server rack.,17.73,Cable,Saturday,0,1,20,WEEKEND,52,False
+E-1026,Maria De Souza,Procurement,2023-12-17,Office Supplies,Stationery purchase for procurement team.,42.16,Stationery,Sunday,0,4,20,WEEKEND,80,False
+E-1006,Lucas Fernandes,Procurement,2023-12-17,Office Supplies,Bulk paper purchase for Q1 procurement.,338.11,Bulk,Sunday,0,3,20,WEEKEND,80,False
+E-1028,Rohan Patel,IT,2023-12-17,Office Supplies,SSD upgrade for server maintenance.,305.52,SSD,Sunday,0,3,20,WEEKEND,20,False
+E-1026,Maria De Souza,Procurement,2023-12-18,Office Supplies,Stationery purchase for procurement team.,54.33,Stationery,Monday,0,5,0,,80,True
+E-1006,Lucas Fernandes,Procurement,2023-12-19,Office Supplies,Bulk paper purchase for Q1 procurement.,318.1,Bulk,Tuesday,0,3,0,,80,True
+E-1027,Ahmed El Sayed,Logistics,2023-12-19,Travel,Hotel stay for logistics conference in Cairo.,472.06,Hotel,Tuesday,0,4,0,,20,True
+E-1036,Nina Scholz,Legal,2023-12-21,Other,Notarization fee for contract execution.,107.12,Notarization,Thursday,0,1,0,,85,True
+E-1044,Wei Chen,R&D,2023-12-21,Other,Lab equipment calibration fee.,286.1,Lab,Thursday,0,2,0,,88,True
+E-1014,Sandra Müller,Procurement,2023-12-21,Other,Mileage reimbursement for supplier site visit.,0.51,Mileage,Thursday,0,5,40,DUPLICATE,51,False
+E-1006,Lucas Fernandes,Procurement,2023-12-21,Office Supplies,Bulk paper purchase for Q1 procurement.,372.25,Bulk,Thursday,0,3,0,,80,True
+E-1044,Wei Chen,R&D,2023-12-21,Other,Lab equipment calibration fee.,286.1,Lab,Thursday,0,2,70,"DUPLICATE,SPLIT",68,False
+E-1025,Tarek El-Sayed,Sales,2023-12-22,Travel,Domestic flight for client meeting in Cairo.,219.87,Domestic,Friday,0,2,0,,58,True
+E-1012,Mikhail Ivanov,Logistics,2023-12-22,Other,Courier service for urgent shipment to Moscow.,111.43,Courier,Friday,0,1,0,,85,True
+E-1005,Fatima Al Zahra,HR,2023-12-22,Training,Registration for online HR compliance course.,113.64,Registration,Friday,0,1,0,,48,True
+E-1008,Sophia Rossi,Legal,2023-12-23,Entertainment,"Client entertainment at The Ivy, London.",470.54,Client,Saturday,0,4,20,WEEKEND,80,False
+E-1049,Mohammed Al Farsi,Logistics,2023-12-23,Other,Refreshments for warehouse staff during inventory.,47.32,Refreshments,Saturday,0,4,20,WEEKEND,36,False
+E-1049,Mohammed Al Farsi,Logistics,2023-12-23,Other,Refreshments for warehouse staff during inventory.,47.32,Refreshments,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1045,Emily White,Legal,2023-12-23,Training,Legal ethics workshop attendance fee.,184.89,Legal,Saturday,0,1,20,WEEKEND,31,False
+E-1050,Marta Kowalska,Finance,2023-12-23,Office Supplies,Paper and toner for Q1 reporting.,102.51,Paper,Saturday,0,1,20,WEEKEND,28,False
+E-1008,Sophia Rossi,Legal,2023-12-23,Entertainment,"Client entertainment at The Ivy, London.",470.54,Client,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1049,Mohammed Al Farsi,Logistics,2023-12-23,Other,Refreshments for warehouse staff during inventory.,47.32,Refreshments,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1031,Olga Ivanova,Engineering,2023-12-23,Other,Purchase of Jira software license.,407.18,Purchase,Saturday,0,4,20,WEEKEND,26,False
+E-1008,Sophia Rossi,Legal,2023-12-23,Entertainment,"Client entertainment at The Ivy, London.",470.54,Client,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",30,False
+E-1031,Olga Ivanova,Engineering,2023-12-23,Other,Purchase of Jira software license.,407.18,Purchase,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",22,False
+E-1044,Wei Chen,R&D,2023-12-24,Other,Lab equipment calibration fee.,238.74,Lab,Sunday,0,2,20,WEEKEND,63,False
+E-1008,Sophia Rossi,Legal,2023-12-24,Entertainment,"Client entertainment at The Ivy, London.",389.96,Client,Sunday,0,3,20,WEEKEND,25,False
+E-1039,Julia Fischer,Engineering,2023-12-24,Training,Registration fee for Python Bootcamp.,297.41,Registration,Sunday,0,2,20,WEEKEND,80,False
+E-1044,Wei Chen,R&D,2023-12-24,Other,Lab equipment calibration fee.,238.74,Lab,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",38,False
+E-1006,Lucas Fernandes,Procurement,2023-12-24,Office Supplies,Bulk paper purchase for Q1 procurement.,332.92,Bulk,Sunday,0,3,20,WEEKEND,75,False
+E-1039,Julia Fischer,Engineering,2023-12-24,Training,Registration fee for Python Bootcamp.,297.41,Registration,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1044,Wei Chen,R&D,2023-12-24,Other,Lab equipment calibration fee.,238.74,Lab,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1044,Wei Chen,R&D,2023-12-24,Other,Lab equipment calibration fee.,238.74,Lab,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1050,Marta Kowalska,Finance,2023-12-24,Office Supplies,Paper and toner for Q1 reporting.,77.83,Paper,Sunday,0,7,20,WEEKEND,23,False
+E-1006,Lucas Fernandes,Procurement,2023-12-24,Office Supplies,Bulk paper purchase for Q1 procurement.,332.92,Bulk,Sunday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",50,False
+E-1039,Julia Fischer,Engineering,2023-12-24,Training,Registration fee for Python Bootcamp.,297.41,Registration,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",30,False
+E-1006,Lucas Fernandes,Procurement,2023-12-24,Office Supplies,Bulk paper purchase for Q1 procurement.,288.23,Bulk,Sunday,0,2,20,WEEKEND,45,False
+E-1025,Rajiv Kumar,Finance,2023-12-24,Other,Bank charges for international wire transfer.,25.32,Bank,Sunday,0,2,20,WEEKEND,53,False
+E-1014,Sandra Müller,Procurement,2023-12-24,Other,Mileage reimbursement for supplier site visit.,0.33,Mileage,Sunday,0,3,60,"WEEKEND,DUPLICATE",34,False
+E-1014,Sandra Müller,Procurement,2023-12-24,Other,Mileage reimbursement for supplier site visit.,0.33,Mileage,Sunday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1014,Sandra Müller,Procurement,2023-12-25,Other,Mileage reimbursement for supplier site visit.,0.5,Mileage,Monday,0,5,40,DUPLICATE,20,False
+E-1050,Marta Kowalska,Finance,2023-12-25,Office Supplies,Paper and toner for Q1 reporting.,112.05,Paper,Monday,0,1,0,,34,True
+E-1012,Mikhail Ivanov,Logistics,2023-12-25,Other,Courier service for urgent shipment to Moscow.,83.37,Courier,Monday,0,8,0,,85,True
+E-1014,Sandra Müller,Procurement,2023-12-26,Other,Mileage reimbursement for supplier site visit.,0.36,Mileage,Tuesday,0,3,40,DUPLICATE,20,False
+E-1021,James Williams,Sales,2023-12-26,Travel,Taxi fare for client visit in New York.,27.16,Taxi,Tuesday,0,2,0,,85,True
+E-1025,Rajiv Kumar,Finance,2023-12-26,Other,Bank charges for international wire transfer.,27.08,Bank,Tuesday,0,2,0,,53,True
+E-1032,Simone Martins,Procurement,2023-12-26,Office Supplies,Bulk pens and notepads for supplier meetings.,96.37,Bulk,Tuesday,0,9,0,,22,True
+E-1048,Danielle Dubois,Legal,2023-12-27,Entertainment,Theatre tickets for client entertainment.,178.09,Theatre,Wednesday,0,1,0,,23,True
+E-1045,Emily White,Legal,2023-12-28,Training,Legal ethics workshop attendance fee.,160.61,Legal,Thursday,0,1,0,,31,True
+E-1045,Emily White,Legal,2023-12-28,Training,Legal ethics workshop attendance fee.,160.61,Legal,Thursday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1022,Lucas Moreira,Engineering,2023-12-28,Office Supplies,Mechanical keyboard for software development.,117.54,Mechanical,Thursday,0,1,0,,85,True
+E-1022,Lucas Moreira,Engineering,2023-12-28,Office Supplies,Mechanical keyboard for software development.,118.17,Mechanical,Thursday,0,1,30,SPLIT,77,False
+E-1022,Lucas Moreira,Engineering,2023-12-28,Office Supplies,Mechanical keyboard for software development.,118.17,Mechanical,Thursday,0,1,70,"DUPLICATE,SPLIT",57,False
+E-1041,Henry Evans,IT,2023-12-28,Other,Cable replacement for server rack.,17.88,Cable,Thursday,0,1,40,DUPLICATE,40,False
+E-1022,Lucas Moreira,Engineering,2023-12-28,Office Supplies,Mechanical keyboard for software development.,117.54,Mechanical,Thursday,0,1,70,"DUPLICATE,SPLIT",37,False
+E-1022,Lucas Moreira,Engineering,2023-12-28,Office Supplies,Mechanical keyboard for software development.,118.17,Mechanical,Thursday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1005,Fatima Al Zahra,HR,2023-12-29,Training,Registration for online HR compliance course.,131.71,Registration,Friday,0,1,0,,48,True
+E-1044,Wei Chen,R&D,2023-12-29,Other,Lab equipment calibration fee.,255.01,Lab,Friday,0,2,0,,20,True
+E-1028,Rohan Patel,IT,2023-12-29,Office Supplies,SSD upgrade for server maintenance.,257.15,SSD,Friday,0,2,0,,22,True
+E-1014,Sandra Müller,Procurement,2023-12-30,Other,Mileage reimbursement for supplier site visit.,0.3,Mileage,Saturday,0,3,60,"WEEKEND,DUPLICATE",20,False
+E-1014,Sandra Müller,Procurement,2023-12-30,Other,Mileage reimbursement for supplier site visit.,0.39,Mileage,Saturday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1014,Sandra Müller,Procurement,2023-12-30,Other,Mileage reimbursement for supplier site visit.,0.47,Mileage,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1002,Linda Zhang,Engineering,2023-12-30,Office Supplies,Purchase of USB-C adapters for team laptops.,93.04,Purchase,Saturday,0,9,20,WEEKEND,80,False
+E-1035,Sunil Gupta,Finance,2023-12-31,Other,Courier service for finance documents.,19.64,Courier,Sunday,0,1,20,WEEKEND,80,False
+E-1050,Marta Kowalska,Finance,2023-12-31,Office Supplies,Paper and toner for Q1 reporting.,100.95,Paper,Sunday,0,1,20,WEEKEND,25,False
+E-1035,Sunil Gupta,Finance,2023-12-31,Other,Courier service for finance documents.,19.64,Courier,Sunday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1050,Marta Kowalska,Finance,2023-12-31,Office Supplies,Paper and toner for Q1 reporting.,100.95,Paper,Sunday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",37,False
+E-1029,Tessa Liu,Finance,2023-12-31,Entertainment,Team outing at bowling alley.,618.26,Team,Sunday,0,6,20,WEEKEND,80,False
+E-1050,Marta Kowalska,Finance,2023-12-31,Office Supplies,Paper and toner for Q1 reporting.,100.95,Paper,Sunday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",31,False
+E-1013,Chen Wei,R&D,2024-01-01,Other,Patent filing fee for new product prototype.,712.88,Patent,Monday,0,7,0,,85,True
+E-1031,Olga Ivanova,Engineering,2024-01-01,Other,Purchase of Jira software license.,341.12,Purchase,Monday,0,3,0,,30,True
+E-1013,Chen Wei,R&D,2024-01-01,Other,Patent filing fee for new product prototype.,712.88,Patent,Monday,0,7,70,"DUPLICATE,SPLIT",65,False
+E-1031,Olga Ivanova,Engineering,2024-01-01,Other,Purchase of Jira software license.,341.12,Purchase,Monday,0,3,70,"DUPLICATE,SPLIT",37,False
+E-1041,Henry Evans,IT,2024-01-02,Other,Cable replacement for server rack.,21.85,Cable,Tuesday,0,2,0,,40,True
+E-1050,Marta Kowalska,Finance,2024-01-02,Office Supplies,Paper and toner for Q1 reporting.,92.06,Paper,Tuesday,0,9,0,,30,True
+E-1043,Alicia Brown,HR,2024-01-02,Meals,Lunch for HR interview panel.,34.53,Lunch,Tuesday,0,3,0,,23,True
+E-1006,Lucas Fernandes,Procurement,2024-01-03,Office Supplies,Bulk paper purchase for Q1 procurement.,280.08,Bulk,Wednesday,0,2,0,,45,True
+E-1008,Sophia Rossi,Legal,2024-01-03,Entertainment,"Client entertainment at The Ivy, London.",516.8,Client,Wednesday,0,5,0,,25,True
+E-1021,James Williams,Sales,2024-01-04,Travel,Taxi fare for client visit in New York.,27.54,Taxi,Thursday,0,2,40,DUPLICATE,73,False
+E-1006,Lucas Fernandes,Procurement,2024-01-04,Office Supplies,Bulk paper purchase for Q1 procurement.,408.18,Bulk,Thursday,0,4,0,,45,True
+E-1017,Yuki Sato,Engineering,2024-01-05,Other,Taxi fare for client on-site visit in Tokyo.,35.95,Taxi,Friday,0,3,0,,85,True
+E-1017,Yuki Sato,Engineering,2024-01-05,Other,Taxi fare for client on-site visit in Tokyo.,35.95,Taxi,Friday,0,3,70,"DUPLICATE,SPLIT",65,False
+E-1011,Jiahao Chen,R&D,2024-01-05,Training,Online machine learning workshop registration.,328.23,Online,Friday,0,3,0,,20,True
+E-1022,Lucas Moreira,Engineering,2024-01-05,Office Supplies,Mechanical keyboard for software development.,137.5,Mechanical,Friday,0,1,0,,20,True
+E-1048,Danielle Dubois,Legal,2024-01-05,Entertainment,Theatre tickets for client entertainment.,194.23,Theatre,Friday,0,1,0,,23,True
+E-1017,Yuki Sato,Engineering,2024-01-05,Other,Taxi fare for client on-site visit in Tokyo.,35.95,Taxi,Friday,0,3,70,"DUPLICATE,SPLIT",45,False
+E-1011,Jiahao Chen,R&D,2024-01-05,Training,Online machine learning workshop registration.,328.23,Online,Friday,0,3,70,"DUPLICATE,SPLIT",22,False
+E-1022,Lucas Moreira,Engineering,2024-01-05,Office Supplies,Mechanical keyboard for software development.,137.5,Mechanical,Friday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1025,Rajiv Kumar,Finance,2024-01-05,Other,Bank charges for international wire transfer.,24.97,Bank,Friday,0,2,40,DUPLICATE,41,False
+E-1021,James Williams,Sales,2024-01-06,Travel,Taxi fare for client visit in New York.,21.5,Taxi,Saturday,0,2,20,WEEKEND,68,False
+E-1044,Wei Chen,R&D,2024-01-06,Other,Lab equipment calibration fee.,237.55,Lab,Saturday,0,2,20,WEEKEND,20,False
+E-1033,David Smith,Sales,2024-01-06,Meals,Lunch with prospective client at Olive Garden.,63.61,Lunch,Saturday,0,6,20,WEEKEND,80,False
+E-1030,Khaled Mansour,Sales,2024-01-06,Travel,Parking fee at Dubai client site.,10.52,Parking,Saturday,0,1,20,WEEKEND,80,False
+E-1031,Olga Ivanova,Engineering,2024-01-06,Other,Purchase of Jira software license.,291.09,Purchase,Saturday,0,2,20,WEEKEND,35,False
+E-1012,Mikhail Ivanov,Logistics,2024-01-07,Other,Courier service for urgent shipment to Moscow.,90.99,Courier,Sunday,0,9,20,WEEKEND,80,False
+E-1032,Simone Martins,Procurement,2024-01-07,Office Supplies,Bulk pens and notepads for supplier meetings.,79.34,Bulk,Sunday,0,7,20,WEEKEND,27,False
+E-1012,Mikhail Ivanov,Logistics,2024-01-07,Other,Courier service for urgent shipment to Moscow.,90.99,Courier,Sunday,0,9,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1032,Simone Martins,Procurement,2024-01-07,Office Supplies,Bulk pens and notepads for supplier meetings.,79.34,Bulk,Sunday,0,7,90,"WEEKEND,DUPLICATE,SPLIT",30,False
+E-1043,Alicia Brown,HR,2024-01-08,Meals,Lunch for HR interview panel.,41.4,Lunch,Monday,0,4,0,,23,True
+E-1043,Alicia Brown,HR,2024-01-08,Meals,Lunch for HR interview panel.,41.4,Lunch,Monday,0,4,70,"DUPLICATE,SPLIT",20,False
+E-1033,David Smith,Sales,2024-01-08,Meals,Lunch with prospective client at Olive Garden.,75.04,Lunch,Monday,0,7,0,,80,True
+E-1021,James Williams,Sales,2024-01-08,Travel,Taxi fare for client visit in New York.,23.82,Taxi,Monday,0,2,0,,68,True
+E-1021,James Williams,Sales,2024-01-08,Travel,Taxi fare for client visit in New York.,23.82,Taxi,Monday,0,2,70,"DUPLICATE,SPLIT",48,False
+E-1033,David Smith,Sales,2024-01-08,Meals,Lunch with prospective client at Olive Garden.,75.04,Lunch,Monday,0,7,70,"DUPLICATE,SPLIT",60,False
+E-1033,David Smith,Sales,2024-01-08,Meals,Lunch with prospective client at Olive Garden.,75.04,Lunch,Monday,0,7,70,"DUPLICATE,SPLIT",40,False
+E-1017,Yuki Sato,Engineering,2024-01-08,Other,Taxi fare for client on-site visit in Tokyo.,39.92,Taxi,Monday,0,3,0,,45,True
+E-1021,James Williams,Sales,2024-01-08,Travel,Taxi fare for client visit in New York.,23.82,Taxi,Monday,0,2,70,"DUPLICATE,SPLIT",28,False
+E-1025,Rajiv Kumar,Finance,2024-01-09,Other,Bank charges for international wire transfer.,21.86,Bank,Tuesday,0,2,0,,41,True
+E-1041,Henry Evans,IT,2024-01-09,Other,Cable replacement for server rack.,17.41,Cable,Tuesday,0,1,40,DUPLICATE,28,False
+E-1041,Henry Evans,IT,2024-01-09,Other,Cable replacement for server rack.,17.41,Cable,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1041,Henry Evans,IT,2024-01-09,Other,Cable replacement for server rack.,17.41,Cable,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1011,Jiahao Chen,R&D,2024-01-09,Training,Online machine learning workshop registration.,289.45,Online,Tuesday,0,2,0,,37,True
+E-1029,Tessa Liu,Finance,2024-01-09,Entertainment,Team outing at bowling alley.,410.82,Team,Tuesday,0,4,0,,80,True
+E-1025,Rajiv Kumar,Finance,2024-01-09,Other,Bank charges for international wire transfer.,21.86,Bank,Tuesday,0,2,70,"DUPLICATE,SPLIT",21,False
+E-1022,Lucas Moreira,Engineering,2024-01-10,Office Supplies,Mechanical keyboard for software development.,116.11,Mechanical,Wednesday,0,1,0,,20,True
+E-1008,Sophia Rossi,Legal,2024-01-10,Entertainment,"Client entertainment at The Ivy, London.",445.85,Client,Wednesday,0,4,0,,25,True
+E-1031,Olga Ivanova,Engineering,2024-01-10,Other,Purchase of Jira software license.,391.41,Purchase,Wednesday,0,3,0,,28,True
+E-1045,Emily White,Legal,2024-01-10,Training,Legal ethics workshop attendance fee.,163.15,Legal,Wednesday,0,1,0,,22,True
+E-1036,Nina Scholz,Legal,2024-01-10,Other,Notarization fee for contract execution.,123.67,Notarization,Wednesday,0,1,0,,88,True
+E-1014,Sandra Müller,Procurement,2024-01-11,Other,Mileage reimbursement for supplier site visit.,0.34,Mileage,Thursday,0,3,40,DUPLICATE,20,False
+E-1014,Sandra Müller,Procurement,2024-01-11,Other,Mileage reimbursement for supplier site visit.,0.34,Mileage,Thursday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1038,Thabo Mokoena,Sales,2024-01-11,Travel,Car rental for client tour in Johannesburg.,1090.62,Car,Thursday,0,1,0,,35,True
+E-1022,Lucas Moreira,Engineering,2024-01-11,Office Supplies,Mechanical keyboard for software development.,136.96,Mechanical,Thursday,0,1,0,,20,True
+E-1038,Thabo Mokoena,Sales,2024-01-12,Travel,Car rental for client tour in Johannesburg.,866.6,Car,Friday,0,8,0,,21,True
+E-1002,Linda Zhang,Engineering,2024-01-13,Office Supplies,Purchase of USB-C adapters for team laptops.,96.0,Purchase,Saturday,0,9,20,WEEKEND,75,False
+E-1002,Linda Zhang,Engineering,2024-01-13,Office Supplies,Purchase of USB-C adapters for team laptops.,96.0,Purchase,Saturday,0,9,90,"WEEKEND,DUPLICATE,SPLIT",50,False
+E-1008,Sophia Rossi,Legal,2024-01-13,Entertainment,"Client entertainment at The Ivy, London.",474.31,Client,Saturday,0,4,20,WEEKEND,20,False
+E-1014,Sandra Müller,Procurement,2024-01-14,Other,Mileage reimbursement for supplier site visit.,0.33,Mileage,Sunday,0,3,60,"WEEKEND,DUPLICATE",20,False
+E-1022,Lucas Moreira,Engineering,2024-01-14,Office Supplies,Mechanical keyboard for software development.,97.67,Mechanical,Sunday,0,9,20,WEEKEND,20,False
+E-1005,Fatima Al Zahra,HR,2024-01-15,Training,Registration for online HR compliance course.,123.43,Registration,Monday,0,1,0,,51,True
+E-1030,Khaled Mansour,Sales,2024-01-15,Travel,Parking fee at Dubai client site.,9.26,Parking,Monday,0,9,0,,80,True
+E-1004,Priya Nair,Finance,2024-01-15,Meals,Team lunch after quarterly review meeting.,48.65,Team,Monday,0,4,0,,85,True
+E-1030,Khaled Mansour,Sales,2024-01-15,Travel,Parking fee at Dubai client site.,9.26,Parking,Monday,0,9,70,"DUPLICATE,SPLIT",60,False
+E-1039,Julia Fischer,Engineering,2024-01-15,Training,Registration fee for Python Bootcamp.,441.31,Registration,Monday,0,4,0,,33,True
+E-1001,Samuel L. Miller,Sales,2024-01-15,Travel,"Flight to client meeting in Houston, United States.",376.13,Flight,Monday,0,3,0,,85,True
+E-1046,Giuseppe Ricci,Engineering,2024-01-16,Other,Replacement power tools for workshop.,215.71,Replacement,Tuesday,0,2,0,,45,True
+E-1020,Hannah Müller,Legal,2024-01-16,Meals,Business lunch with external counsel.,64.69,Business,Tuesday,0,6,0,,85,True
+E-1020,Hannah Müller,Legal,2024-01-16,Meals,Business lunch with external counsel.,64.69,Business,Tuesday,0,6,70,"DUPLICATE,SPLIT",65,False
+E-1046,Giuseppe Ricci,Engineering,2024-01-16,Other,Replacement power tools for workshop.,192.02,Replacement,Tuesday,0,1,0,,45,True
+E-1020,Hannah Müller,Legal,2024-01-16,Meals,Business lunch with external counsel.,64.69,Business,Tuesday,0,6,70,"DUPLICATE,SPLIT",45,False
+E-1046,Giuseppe Ricci,Engineering,2024-01-16,Other,Replacement power tools for workshop.,192.02,Replacement,Tuesday,0,1,70,"DUPLICATE,SPLIT",25,False
+E-1048,Danielle Dubois,Legal,2024-01-16,Entertainment,Theatre tickets for client entertainment.,171.67,Theatre,Tuesday,0,1,0,,25,True
+E-1023,Akira Tanaka,R&D,2024-01-16,Training,Attendance fee for AI conference in Osaka.,289.24,Attendance,Tuesday,0,2,0,,85,True
+E-1022,Lucas Moreira,Engineering,2024-01-16,Office Supplies,Mechanical keyboard for software development.,115.97,Mechanical,Tuesday,0,1,40,DUPLICATE,20,False
+E-1022,Lucas Moreira,Engineering,2024-01-16,Office Supplies,Mechanical keyboard for software development.,93.59,Mechanical,Tuesday,0,9,0,,20,True
+E-1019,Marina Petrova,Finance,2024-01-16,Office Supplies,Replacement printer ink cartridges.,60.25,Replacement,Tuesday,0,6,0,,83,True
+E-1048,Danielle Dubois,Legal,2024-01-16,Entertainment,Theatre tickets for client entertainment.,171.67,Theatre,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1012,Mikhail Ivanov,Logistics,2024-01-17,Other,Courier service for urgent shipment to Moscow.,127.65,Courier,Wednesday,0,1,0,,55,True
+E-1016,John P. Carter,IT,2024-01-17,Training,Cybersecurity certification exam fee.,410.74,Cybersecurity,Wednesday,0,4,0,,85,True
+E-1013,Chen Wei,R&D,2024-01-17,Other,Patent filing fee for new product prototype.,729.87,Patent,Wednesday,0,7,0,,68,True
+E-1019,Marina Petrova,Finance,2024-01-17,Office Supplies,Replacement printer ink cartridges.,51.02,Replacement,Wednesday,0,5,0,,83,True
+E-1013,Chen Wei,R&D,2024-01-17,Other,Patent filing fee for new product prototype.,790.86,Patent,Wednesday,0,7,0,,68,True
+E-1013,Chen Wei,R&D,2024-01-17,Other,Patent filing fee for new product prototype.,790.86,Patent,Wednesday,0,7,70,"DUPLICATE,SPLIT",48,False
+E-1005,Fatima Al Zahra,HR,2024-01-17,Training,Registration for online HR compliance course.,125.42,Registration,Wednesday,0,1,0,,51,True
+E-1013,Chen Wei,R&D,2024-01-17,Other,Patent filing fee for new product prototype.,790.86,Patent,Wednesday,0,7,70,"DUPLICATE,SPLIT",28,False
+E-1029,Tessa Liu,Finance,2024-01-17,Entertainment,Team outing at bowling alley.,498.42,Team,Wednesday,0,4,0,,80,True
+E-1005,Fatima Al Zahra,HR,2024-01-17,Training,Registration for online HR compliance course.,125.42,Registration,Wednesday,0,1,70,"DUPLICATE,SPLIT",31,False
+E-1016,John P. Carter,IT,2024-01-17,Training,Cybersecurity certification exam fee.,410.74,Cybersecurity,Wednesday,0,4,70,"DUPLICATE,SPLIT",65,False
+E-1029,Tessa Liu,Finance,2024-01-17,Entertainment,Team outing at bowling alley.,498.42,Team,Wednesday,0,4,70,"DUPLICATE,SPLIT",60,False
+E-1029,Tessa Liu,Finance,2024-01-17,Entertainment,Team outing at bowling alley.,498.42,Team,Wednesday,0,4,70,"DUPLICATE,SPLIT",40,False
+E-1019,Marina Petrova,Finance,2024-01-17,Office Supplies,Replacement printer ink cartridges.,51.02,Replacement,Wednesday,0,5,70,"DUPLICATE,SPLIT",63,False
+E-1013,Chen Wei,R&D,2024-01-17,Other,Patent filing fee for new product prototype.,790.86,Patent,Wednesday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1019,Marina Petrova,Finance,2024-01-17,Office Supplies,Replacement printer ink cartridges.,51.02,Replacement,Wednesday,0,5,70,"DUPLICATE,SPLIT",43,False
+E-1027,Ahmed El Sayed,Logistics,2024-01-18,Travel,Hotel stay for logistics conference in Cairo.,473.66,Hotel,Thursday,0,4,0,,22,True
+E-1010,Evelyn Lee,Marketing,2024-01-18,Meals,Lunch at conference in Singapore.,40.31,Lunch,Thursday,0,4,0,,85,True
+E-1010,Evelyn Lee,Marketing,2024-01-18,Meals,Lunch at conference in Singapore.,40.31,Lunch,Thursday,0,4,70,"DUPLICATE,SPLIT",65,False
+E-1011,Jiahao Chen,R&D,2024-01-19,Training,Online machine learning workshop registration.,302.21,Online,Friday,0,3,0,,30,True
+E-1016,John P. Carter,IT,2024-01-19,Training,Cybersecurity certification exam fee.,320.02,Cybersecurity,Friday,0,3,0,,65,True
+E-1016,John P. Carter,IT,2024-01-19,Training,Cybersecurity certification exam fee.,320.02,Cybersecurity,Friday,0,3,70,"DUPLICATE,SPLIT",45,False
+E-1011,Jiahao Chen,R&D,2024-01-19,Training,Online machine learning workshop registration.,302.21,Online,Friday,0,3,70,"DUPLICATE,SPLIT",37,False
+E-1017,Yuki Sato,Engineering,2024-01-19,Other,Taxi fare for client on-site visit in Tokyo.,39.99,Taxi,Friday,0,3,40,DUPLICATE,33,False
+E-1011,Jiahao Chen,R&D,2024-01-19,Training,Online machine learning workshop registration.,254.5,Online,Friday,0,2,0,,23,True
+E-1011,Jiahao Chen,R&D,2024-01-19,Training,Online machine learning workshop registration.,302.21,Online,Friday,0,3,70,"DUPLICATE,SPLIT",38,False
+E-1049,Mohammed Al Farsi,Logistics,2024-01-20,Other,Refreshments for warehouse staff during inventory.,42.45,Refreshments,Saturday,0,4,20,WEEKEND,20,False
+E-1020,Hannah Müller,Legal,2024-01-20,Meals,Business lunch with external counsel.,94.7,Business,Saturday,0,9,20,WEEKEND,40,False
+E-1002,Linda Zhang,Engineering,2024-01-21,Office Supplies,Purchase of USB-C adapters for team laptops.,70.1,Purchase,Sunday,0,7,20,WEEKEND,45,False
+E-1013,Chen Wei,R&D,2024-01-21,Other,Patent filing fee for new product prototype.,718.33,Patent,Sunday,0,7,20,WEEKEND,20,False
+E-1016,John P. Carter,IT,2024-01-21,Training,Cybersecurity certification exam fee.,342.78,Cybersecurity,Sunday,0,3,20,WEEKEND,40,False
+E-1012,Mikhail Ivanov,Logistics,2024-01-21,Other,Courier service for urgent shipment to Moscow.,95.43,Courier,Sunday,0,9,20,WEEKEND,50,False
+E-1016,John P. Carter,IT,2024-01-21,Training,Cybersecurity certification exam fee.,342.78,Cybersecurity,Sunday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1033,David Smith,Sales,2024-01-21,Meals,Lunch with prospective client at Olive Garden.,60.09,Lunch,Sunday,0,6,20,WEEKEND,35,False
+E-1013,Chen Wei,R&D,2024-01-21,Other,Patent filing fee for new product prototype.,718.33,Patent,Sunday,0,7,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1033,David Smith,Sales,2024-01-21,Meals,Lunch with prospective client at Olive Garden.,60.09,Lunch,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1013,Chen Wei,R&D,2024-01-21,Other,Patent filing fee for new product prototype.,718.33,Patent,Sunday,0,7,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1039,Julia Fischer,Engineering,2024-01-22,Training,Registration fee for Python Bootcamp.,380.86,Registration,Monday,0,3,0,,33,True
+E-1004,Priya Nair,Finance,2024-01-22,Meals,Team lunch after quarterly review meeting.,50.08,Team,Monday,0,5,0,,85,True
+E-1019,Marina Petrova,Finance,2024-01-22,Office Supplies,Replacement printer ink cartridges.,50.53,Replacement,Monday,0,5,40,DUPLICATE,31,False
+E-1039,Julia Fischer,Engineering,2024-01-22,Training,Registration fee for Python Bootcamp.,380.86,Registration,Monday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1019,Marina Petrova,Finance,2024-01-22,Office Supplies,Replacement printer ink cartridges.,50.53,Replacement,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1043,Alicia Brown,HR,2024-01-22,Meals,Lunch for HR interview panel.,53.05,Lunch,Monday,0,5,0,,22,True
+E-1008,Sophia Rossi,Legal,2024-01-22,Entertainment,"Client entertainment at The Ivy, London.",458.05,Client,Monday,0,4,0,,20,True
+E-1019,Marina Petrova,Finance,2024-01-22,Office Supplies,Replacement printer ink cartridges.,50.53,Replacement,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1039,Julia Fischer,Engineering,2024-01-22,Training,Registration fee for Python Bootcamp.,380.86,Registration,Monday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1041,Henry Evans,IT,2024-01-23,Other,Cable replacement for server rack.,16.27,Cable,Tuesday,0,1,0,,22,True
+E-1036,Nina Scholz,Legal,2024-01-23,Other,Notarization fee for contract execution.,131.34,Notarization,Tuesday,0,1,0,,90,True
+E-1036,Nina Scholz,Legal,2024-01-23,Other,Notarization fee for contract execution.,131.34,Notarization,Tuesday,0,1,70,"DUPLICATE,SPLIT",70,False
+E-1031,Olga Ivanova,Engineering,2024-01-23,Other,Purchase of Jira software license.,363.11,Purchase,Tuesday,0,3,0,,39,True
+E-1005,Fatima Al Zahra,HR,2024-01-23,Training,Registration for online HR compliance course.,130.38,Registration,Tuesday,0,1,0,,31,True
+E-1020,Hannah Müller,Legal,2024-01-23,Meals,Business lunch with external counsel.,74.44,Business,Tuesday,0,7,0,,40,True
+E-1010,Evelyn Lee,Marketing,2024-01-23,Meals,Lunch at conference in Singapore.,35.33,Lunch,Tuesday,0,3,0,,65,True
+E-1031,Olga Ivanova,Engineering,2024-01-23,Other,Purchase of Jira software license.,363.11,Purchase,Tuesday,0,3,70,"DUPLICATE,SPLIT",21,False
+E-1046,Giuseppe Ricci,Engineering,2024-01-24,Other,Replacement power tools for workshop.,223.05,Replacement,Wednesday,0,2,0,,25,True
+E-1014,Sandra Müller,Procurement,2024-01-24,Other,Mileage reimbursement for supplier site visit.,0.3,Mileage,Wednesday,0,3,40,DUPLICATE,20,False
+E-1038,Thabo Mokoena,Sales,2024-01-24,Travel,Car rental for client tour in Johannesburg.,975.49,Car,Wednesday,0,9,0,,26,True
+E-1043,Alicia Brown,HR,2024-01-24,Meals,Lunch for HR interview panel.,41.23,Lunch,Wednesday,0,4,40,DUPLICATE,20,False
+E-1049,Mohammed Al Farsi,Logistics,2024-01-24,Other,Refreshments for warehouse staff during inventory.,44.11,Refreshments,Wednesday,0,4,0,,20,True
+E-1043,Alicia Brown,HR,2024-01-24,Meals,Lunch for HR interview panel.,41.23,Lunch,Wednesday,0,4,70,"DUPLICATE,SPLIT",20,False
+E-1004,Priya Nair,Finance,2024-01-24,Meals,Team lunch after quarterly review meeting.,59.92,Team,Wednesday,0,5,0,,85,True
+E-1024,Isabel Martinez,Marketing,2024-01-24,Entertainment,Tickets for business networking event.,169.29,Tickets,Wednesday,0,1,0,,85,True
+E-1004,Priya Nair,Finance,2024-01-24,Meals,Team lunch after quarterly review meeting.,61.66,Team,Wednesday,0,6,30,SPLIT,77,False
+E-1004,Priya Nair,Finance,2024-01-24,Meals,Team lunch after quarterly review meeting.,59.92,Team,Wednesday,0,5,70,"DUPLICATE,SPLIT",57,False
+E-1011,Jiahao Chen,R&D,2024-01-24,Training,Online machine learning workshop registration.,258.23,Online,Wednesday,0,2,0,,24,True
+E-1019,Marina Petrova,Finance,2024-01-24,Office Supplies,Replacement printer ink cartridges.,54.89,Replacement,Wednesday,0,5,0,,20,True
+E-1011,Jiahao Chen,R&D,2024-01-24,Training,Online machine learning workshop registration.,258.23,Online,Wednesday,0,2,70,"DUPLICATE,SPLIT",34,False
+E-1011,Jiahao Chen,R&D,2024-01-24,Training,Online machine learning workshop registration.,258.23,Online,Wednesday,0,2,70,"DUPLICATE,SPLIT",37,False
+E-1011,Jiahao Chen,R&D,2024-01-24,Training,Online machine learning workshop registration.,258.23,Online,Wednesday,0,2,70,"DUPLICATE,SPLIT",34,False
+E-1024,Isabel Martinez,Marketing,2024-01-24,Entertainment,Tickets for business networking event.,169.29,Tickets,Wednesday,0,1,70,"DUPLICATE,SPLIT",65,False
+E-1043,Alicia Brown,HR,2024-01-24,Meals,Lunch for HR interview panel.,41.23,Lunch,Wednesday,0,4,70,"DUPLICATE,SPLIT",20,False
+E-1024,Isabel Martinez,Marketing,2024-01-24,Entertainment,Tickets for business networking event.,169.29,Tickets,Wednesday,0,1,70,"DUPLICATE,SPLIT",45,False
+E-1043,Alicia Brown,HR,2024-01-24,Meals,Lunch for HR interview panel.,41.23,Lunch,Wednesday,0,4,70,"DUPLICATE,SPLIT",20,False
+E-1046,Giuseppe Ricci,Engineering,2024-01-24,Other,Replacement power tools for workshop.,223.05,Replacement,Wednesday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1004,Priya Nair,Finance,2024-01-24,Meals,Team lunch after quarterly review meeting.,61.66,Team,Wednesday,0,6,70,"DUPLICATE,SPLIT",37,False
+E-1049,Mohammed Al Farsi,Logistics,2024-01-24,Other,Refreshments for warehouse staff during inventory.,44.11,Refreshments,Wednesday,0,4,70,"DUPLICATE,SPLIT",20,False
+E-1004,Priya Nair,Finance,2024-01-24,Meals,Team lunch after quarterly review meeting.,61.66,Team,Wednesday,0,6,70,"DUPLICATE,SPLIT",20,False
+E-1034,Katarina Novak,HR,2024-01-25,Training,Purchase of corporate wellness webinar.,99.18,Purchase,Thursday,0,9,0,,85,True
+E-1021,James Williams,Sales,2024-01-25,Travel,Taxi fare for client visit in New York.,25.99,Taxi,Thursday,0,2,0,,31,True
+E-1020,Hannah Müller,Legal,2024-01-25,Meals,Business lunch with external counsel.,98.35,Business,Thursday,0,9,0,,40,True
+E-1021,James Williams,Sales,2024-01-25,Travel,Taxi fare for client visit in New York.,25.99,Taxi,Thursday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1040,Megan O'Brien,Marketing,2024-01-25,Entertainment,Event sponsorship for local startup meet.,3015.35,Event,Thursday,0,3,0,,85,True
+E-1040,Megan O'Brien,Marketing,2024-01-25,Entertainment,Event sponsorship for local startup meet.,3015.35,Event,Thursday,0,3,70,"DUPLICATE,SPLIT",65,False
+E-1006,Lucas Fernandes,Procurement,2024-01-25,Office Supplies,Bulk paper purchase for Q1 procurement.,349.03,Bulk,Thursday,0,3,0,,48,True
+E-1021,James Williams,Sales,2024-01-25,Travel,Taxi fare for client visit in New York.,25.99,Taxi,Thursday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1016,John P. Carter,IT,2024-01-25,Training,Cybersecurity certification exam fee.,368.16,Cybersecurity,Thursday,0,3,0,,20,True
+E-1006,Lucas Fernandes,Procurement,2024-01-25,Office Supplies,Bulk paper purchase for Q1 procurement.,349.03,Bulk,Thursday,0,3,70,"DUPLICATE,SPLIT",28,False
+E-1037,Wei Zhang,R&D,2024-01-26,Office Supplies,Mouse and keyboard for research lab.,60.04,Mouse,Friday,0,6,0,,85,True
+E-1034,Katarina Novak,HR,2024-01-26,Training,Purchase of corporate wellness webinar.,82.92,Purchase,Friday,0,8,0,,85,True
+E-1029,Tessa Liu,Finance,2024-01-26,Entertainment,Team outing at bowling alley.,343.21,Team,Friday,0,3,0,,40,True
+E-1029,Tessa Liu,Finance,2024-01-26,Entertainment,Team outing at bowling alley.,343.21,Team,Friday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1034,Katarina Novak,HR,2024-01-26,Training,Purchase of corporate wellness webinar.,82.92,Purchase,Friday,0,8,70,"DUPLICATE,SPLIT",65,False
+E-1004,Priya Nair,Finance,2024-01-27,Meals,Team lunch after quarterly review meeting.,75.73,Team,Saturday,0,7,20,WEEKEND,20,False
+E-1039,Julia Fischer,Engineering,2024-01-27,Training,Registration fee for Python Bootcamp.,415.56,Registration,Saturday,0,4,20,WEEKEND,20,False
+E-1015,Zanele Dlamini,Sales,2024-01-27,Travel,Flight ticket to Durban for client presentation.,1180.75,Flight,Saturday,0,1,20,WEEKEND,80,False
+E-1002,Linda Zhang,Engineering,2024-01-27,Office Supplies,New monitors for software engineers.,526.9,New,Saturday,0,5,20,WEEKEND,40,False
+E-1015,Zanele Dlamini,Sales,2024-01-27,Travel,Flight ticket to Durban for client presentation.,1180.75,Flight,Saturday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1015,Zanele Dlamini,Sales,2024-01-27,Travel,Flight ticket to Durban for client presentation.,1180.75,Flight,Saturday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",30,False
+E-1002,Linda Zhang,Engineering,2024-01-27,Office Supplies,New monitors for software engineers.,526.9,New,Saturday,0,5,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-01-28,Other,Shipping crates for overseas delivery.,288.33,Shipping,Sunday,0,2,20,WEEKEND,80,False
+E-1001,Samuel L. Miller,Sales,2024-01-28,Travel,"Flight to client meeting in Houston, United States.",399.25,Flight,Sunday,0,3,20,WEEKEND,80,False
+E-1029,Tessa Liu,Finance,2024-01-28,Entertainment,Team outing at bowling alley.,561.74,Team,Sunday,0,5,20,WEEKEND,20,False
+E-1033,David Smith,Sales,2024-01-28,Meals,Lunch with prospective client at Olive Garden.,61.5,Lunch,Sunday,0,6,20,WEEKEND,20,False
+E-1028,Rohan Patel,IT,2024-01-28,Office Supplies,SSD upgrade for server maintenance.,286.82,SSD,Sunday,0,2,20,WEEKEND,20,False
+E-1028,Rohan Patel,IT,2024-01-28,Office Supplies,SSD upgrade for server maintenance.,286.82,SSD,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-01-28,Other,Shipping crates for overseas delivery.,288.33,Shipping,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",55,False
+E-1033,David Smith,Sales,2024-01-28,Meals,Lunch with prospective client at Olive Garden.,61.5,Lunch,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1033,David Smith,Sales,2024-01-28,Meals,Lunch with prospective client at Olive Garden.,61.5,Lunch,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-01-28,Other,Shipping crates for overseas delivery.,288.33,Shipping,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",30,False
+E-1033,David Smith,Sales,2024-01-28,Meals,Lunch with prospective client at Olive Garden.,61.5,Lunch,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-01-28,Other,Shipping crates for overseas delivery.,288.33,Shipping,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1033,David Smith,Sales,2024-01-28,Meals,Lunch with prospective client at Olive Garden.,61.5,Lunch,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-01-28,Other,Shipping crates for overseas delivery.,288.33,Shipping,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1028,Rohan Patel,IT,2024-01-28,Office Supplies,SSD upgrade for server maintenance.,286.82,SSD,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1028,Rohan Patel,IT,2024-01-28,Office Supplies,SSD upgrade for server maintenance.,286.82,SSD,Sunday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1013,Chen Wei,R&D,2024-01-29,Other,Patent filing fee for new product prototype.,776.27,Patent,Monday,0,7,0,,20,True
+E-1013,Chen Wei,R&D,2024-01-29,Other,Patent filing fee for new product prototype.,776.27,Patent,Monday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1041,Henry Evans,IT,2024-01-29,Other,Cable replacement for server rack.,18.24,Cable,Monday,0,1,40,DUPLICATE,20,False
+E-1013,Chen Wei,R&D,2024-01-29,Other,Patent filing fee for new product prototype.,776.27,Patent,Monday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1006,Lucas Fernandes,Procurement,2024-01-29,Office Supplies,Bulk paper purchase for Q1 procurement.,364.52,Bulk,Monday,0,3,0,,28,True
+E-1041,Henry Evans,IT,2024-01-29,Other,Cable replacement for server rack.,18.24,Cable,Monday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1033,David Smith,Sales,2024-01-29,Meals,Lunch with prospective client at Olive Garden.,59.04,Lunch,Monday,0,5,0,,20,True
+E-1013,Chen Wei,R&D,2024-01-29,Other,Patent filing fee for new product prototype.,776.27,Patent,Monday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1041,Henry Evans,IT,2024-01-29,Other,Cable replacement for server rack.,18.24,Cable,Monday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1038,Thabo Mokoena,Sales,2024-01-29,Travel,Car rental for client tour in Johannesburg.,1018.21,Car,Monday,0,1,0,,21,True
+E-1016,John P. Carter,IT,2024-01-30,Training,Cybersecurity certification exam fee.,382.15,Cybersecurity,Tuesday,0,3,0,,20,True
+E-1049,Mohammed Al Farsi,Logistics,2024-01-30,Other,Refreshments for warehouse staff during inventory.,51.6,Refreshments,Tuesday,0,5,0,,20,True
+E-1027,Ahmed El Sayed,Logistics,2024-01-30,Travel,Hotel stay for logistics conference in Cairo.,585.45,Hotel,Tuesday,0,5,0,,24,True
+E-1034,Katarina Novak,HR,2024-01-30,Training,Purchase of corporate wellness webinar.,99.6,Purchase,Tuesday,0,9,40,DUPLICATE,53,False
+E-1002,Linda Zhang,Engineering,2024-01-30,Office Supplies,Purchase of USB-C adapters for team laptops.,123.47,Purchase,Tuesday,0,1,0,,20,True
+E-1030,Khaled Mansour,Sales,2024-01-31,Travel,Parking fee at Dubai client site.,5.73,Parking,Wednesday,0,5,0,,63,True
+E-1016,John P. Carter,IT,2024-01-31,Training,Cybersecurity certification exam fee.,389.59,Cybersecurity,Wednesday,0,3,0,,20,True
+E-1020,Hannah Müller,Legal,2024-01-31,Meals,Business lunch with external counsel.,63.05,Business,Wednesday,0,6,0,,40,True
+E-1020,Hannah Müller,Legal,2024-02-01,Meals,Business lunch with external counsel.,94.93,Business,Thursday,0,9,40,DUPLICATE,28,False
+E-1023,Akira Tanaka,R&D,2024-02-01,Training,Attendance fee for AI conference in Osaka.,305.74,Attendance,Thursday,0,3,0,,88,True
+E-1019,Marina Petrova,Finance,2024-02-01,Office Supplies,Replacement printer ink cartridges.,40.54,Replacement,Thursday,0,4,0,,20,True
+E-1010,Evelyn Lee,Marketing,2024-02-01,Meals,Lunch at conference in Singapore.,42.83,Lunch,Thursday,0,4,0,,65,True
+E-1037,Wei Zhang,R&D,2024-02-01,Office Supplies,Mouse and keyboard for research lab.,62.31,Mouse,Thursday,0,6,0,,85,True
+E-1047,Sara Jensen,Marketing,2024-02-01,Meals,Client lunch at The Waterfront.,65.02,Client,Thursday,0,6,0,,25,True
+E-1010,Evelyn Lee,Marketing,2024-02-01,Meals,Lunch at conference in Singapore.,42.23,Lunch,Thursday,0,4,30,SPLIT,57,False
+E-1002,Linda Zhang,Engineering,2024-02-02,Office Supplies,New monitors for software engineers.,545.06,New,Friday,0,5,0,,20,True
+E-1027,Ahmed El Sayed,Logistics,2024-02-02,Travel,Hotel stay for logistics conference in Cairo.,454.94,Hotel,Friday,0,4,0,,32,True
+E-1034,Katarina Novak,HR,2024-02-02,Training,Purchase of corporate wellness webinar.,64.1,Purchase,Friday,0,6,0,,53,True
+E-1036,Nina Scholz,Legal,2024-02-02,Other,Notarization fee for contract execution.,97.65,Notarization,Friday,0,9,0,,70,True
+E-1026,Maria De Souza,Procurement,2024-02-02,Office Supplies,Stationery purchase for procurement team.,56.33,Stationery,Friday,0,5,40,DUPLICATE,68,False
+E-1026,Maria De Souza,Procurement,2024-02-02,Office Supplies,Stationery purchase for procurement team.,31.84,Stationery,Friday,0,3,0,,68,True
+E-1034,Katarina Novak,HR,2024-02-02,Training,Purchase of corporate wellness webinar.,99.79,Purchase,Friday,0,9,40,DUPLICATE,41,False
+E-1020,Hannah Müller,Legal,2024-02-03,Meals,Business lunch with external counsel.,75.93,Business,Saturday,0,7,20,WEEKEND,23,False
+E-1034,Katarina Novak,HR,2024-02-04,Training,Purchase of corporate wellness webinar.,89.22,Purchase,Sunday,0,8,20,WEEKEND,36,False
+E-1012,Mikhail Ivanov,Logistics,2024-02-04,Other,Courier service for urgent shipment to Moscow.,114.43,Courier,Sunday,0,1,20,WEEKEND,45,False
+E-1001,Samuel L. Miller,Sales,2024-02-04,Travel,"Flight to client meeting in Houston, United States.",462.19,Flight,Sunday,0,4,20,WEEKEND,75,False
+E-1001,Samuel L. Miller,Sales,2024-02-04,Travel,"Flight to client meeting in Houston, United States.",462.19,Flight,Sunday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",50,False
+E-1001,Samuel L. Miller,Sales,2024-02-04,Travel,"Flight to client meeting in Houston, United States.",462.19,Flight,Sunday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",25,False
+E-1011,Jiahao Chen,R&D,2024-02-04,Training,Online machine learning workshop registration.,316.66,Online,Sunday,0,3,20,WEEKEND,37,False
+E-1033,David Smith,Sales,2024-02-04,Meals,Lunch with prospective client at Olive Garden.,80.83,Lunch,Sunday,0,8,20,WEEKEND,20,False
+E-1039,Julia Fischer,Engineering,2024-02-04,Training,Registration fee for Python Bootcamp.,345.87,Registration,Sunday,0,3,20,WEEKEND,20,False
+E-1012,Mikhail Ivanov,Logistics,2024-02-04,Other,Courier service for urgent shipment to Moscow.,114.43,Courier,Sunday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1010,Evelyn Lee,Marketing,2024-02-05,Meals,Lunch at conference in Singapore.,30.72,Lunch,Monday,0,3,0,,57,True
+E-1023,Akira Tanaka,R&D,2024-02-05,Training,Attendance fee for AI conference in Osaka.,286.24,Attendance,Monday,0,2,0,,88,True
+E-1016,John P. Carter,IT,2024-02-05,Training,Cybersecurity certification exam fee.,267.9,Cybersecurity,Monday,0,2,0,,20,True
+E-1034,Katarina Novak,HR,2024-02-05,Training,Purchase of corporate wellness webinar.,75.41,Purchase,Monday,0,7,0,,36,True
+E-1036,Nina Scholz,Legal,2024-02-05,Other,Notarization fee for contract execution.,105.61,Notarization,Monday,0,1,0,,70,True
+E-1023,Akira Tanaka,R&D,2024-02-05,Training,Attendance fee for AI conference in Osaka.,286.24,Attendance,Monday,0,2,70,"DUPLICATE,SPLIT",68,False
+E-1034,Katarina Novak,HR,2024-02-05,Training,Purchase of corporate wellness webinar.,75.41,Purchase,Monday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1010,Evelyn Lee,Marketing,2024-02-05,Meals,Lunch at conference in Singapore.,39.23,Lunch,Monday,0,3,0,,57,True
+E-1020,Hannah Müller,Legal,2024-02-06,Meals,Business lunch with external counsel.,85.74,Business,Tuesday,0,8,0,,23,True
+E-1012,Mikhail Ivanov,Logistics,2024-02-06,Other,Courier service for urgent shipment to Moscow.,140.29,Courier,Tuesday,0,1,0,,20,True
+E-1026,Maria De Souza,Procurement,2024-02-06,Office Supplies,Stationery purchase for procurement team.,38.45,Stationery,Tuesday,0,3,0,,68,True
+E-1037,Wei Zhang,R&D,2024-02-06,Office Supplies,Mouse and keyboard for research lab.,93.39,Mouse,Tuesday,0,9,0,,85,True
+E-1047,Sara Jensen,Marketing,2024-02-07,Meals,Client lunch at The Waterfront.,73.26,Client,Wednesday,0,7,0,,25,True
+E-1021,James Williams,Sales,2024-02-07,Travel,Taxi fare for client visit in New York.,28.07,Taxi,Wednesday,0,2,0,,22,True
+E-1014,Sandra Müller,Procurement,2024-02-07,Other,Mileage reimbursement for supplier site visit.,0.44,Mileage,Wednesday,0,4,40,DUPLICATE,20,False
+E-1021,James Williams,Sales,2024-02-07,Travel,Taxi fare for client visit in New York.,28.07,Taxi,Wednesday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1019,Marina Petrova,Finance,2024-02-07,Office Supplies,Replacement printer ink cartridges.,39.06,Replacement,Wednesday,0,3,40,DUPLICATE,20,False
+E-1005,Fatima Al Zahra,HR,2024-02-08,Training,Registration for online HR compliance course.,104.06,Registration,Thursday,0,1,0,,34,True
+E-1024,Isabel Martinez,Marketing,2024-02-08,Entertainment,Tickets for business networking event.,224.17,Tickets,Thursday,0,2,0,,48,True
+E-1005,Fatima Al Zahra,HR,2024-02-08,Training,Registration for online HR compliance course.,104.06,Registration,Thursday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1029,Tessa Liu,Finance,2024-02-08,Entertainment,Team outing at bowling alley.,370.83,Team,Thursday,0,3,0,,22,True
+E-1032,Simone Martins,Procurement,2024-02-08,Office Supplies,Bulk pens and notepads for supplier meetings.,91.96,Bulk,Thursday,0,9,0,,39,True
+E-1024,Isabel Martinez,Marketing,2024-02-08,Entertainment,Tickets for business networking event.,224.17,Tickets,Thursday,0,2,70,"DUPLICATE,SPLIT",28,False
+E-1026,Maria De Souza,Procurement,2024-02-09,Office Supplies,Stationery purchase for procurement team.,43.87,Stationery,Friday,0,4,40,DUPLICATE,56,False
+E-1035,Sunil Gupta,Finance,2024-02-09,Other,Courier service for finance documents.,22.5,Courier,Friday,0,2,0,,58,True
+E-1021,James Williams,Sales,2024-02-09,Travel,Taxi fare for client visit in New York.,22.58,Taxi,Friday,0,2,0,,20,True
+E-1016,John P. Carter,IT,2024-02-09,Training,Cybersecurity certification exam fee.,388.93,Cybersecurity,Friday,0,3,0,,20,True
+E-1026,Maria De Souza,Procurement,2024-02-09,Office Supplies,Stationery purchase for procurement team.,43.87,Stationery,Friday,0,4,70,"DUPLICATE,SPLIT",36,False
+E-1034,Katarina Novak,HR,2024-02-09,Training,Purchase of corporate wellness webinar.,82.05,Purchase,Friday,0,8,0,,20,True
+E-1034,Katarina Novak,HR,2024-02-09,Training,Purchase of corporate wellness webinar.,83.87,Purchase,Friday,0,8,30,SPLIT,20,False
+E-1021,James Williams,Sales,2024-02-09,Travel,Taxi fare for client visit in New York.,23.93,Taxi,Friday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1016,John P. Carter,IT,2024-02-09,Training,Cybersecurity certification exam fee.,388.93,Cybersecurity,Friday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1028,Rohan Patel,IT,2024-02-09,Office Supplies,SSD upgrade for server maintenance.,287.02,SSD,Friday,0,2,40,DUPLICATE,20,False
+E-1033,David Smith,Sales,2024-02-10,Meals,Lunch with prospective client at Olive Garden.,71.9,Lunch,Saturday,0,7,20,WEEKEND,20,False
+E-1033,David Smith,Sales,2024-02-10,Meals,Lunch with prospective client at Olive Garden.,71.9,Lunch,Saturday,0,7,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1043,Alicia Brown,HR,2024-02-10,Meals,Lunch for HR interview panel.,50.21,Lunch,Saturday,0,5,20,WEEKEND,20,False
+E-1042,Natalia Smirnova,Logistics,2024-02-10,Other,Shipping crates for overseas delivery.,298.97,Shipping,Saturday,0,2,20,WEEKEND,20,False
+E-1002,Linda Zhang,Engineering,2024-02-10,Office Supplies,Purchase of USB-C adapters for team laptops.,84.66,Purchase,Saturday,0,8,20,WEEKEND,20,False
+E-1042,Natalia Smirnova,Logistics,2024-02-11,Other,Shipping crates for overseas delivery.,352.13,Shipping,Sunday,0,3,20,WEEKEND,20,False
+E-1039,Julia Fischer,Engineering,2024-02-11,Training,Registration fee for Python Bootcamp.,374.58,Registration,Sunday,0,3,20,WEEKEND,20,False
+E-1042,Natalia Smirnova,Logistics,2024-02-11,Other,Shipping crates for overseas delivery.,352.13,Shipping,Sunday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1005,Fatima Al Zahra,HR,2024-02-11,Training,Registration for online HR compliance course.,155.55,Registration,Sunday,0,1,20,WEEKEND,20,False
+E-1037,Wei Zhang,R&D,2024-02-11,Office Supplies,Mouse and keyboard for research lab.,55.75,Mouse,Sunday,0,5,20,WEEKEND,80,False
+E-1039,Julia Fischer,Engineering,2024-02-12,Training,Registration fee for Python Bootcamp.,363.4,Registration,Monday,0,3,0,,20,True
+E-1027,Ahmed El Sayed,Logistics,2024-02-12,Travel,Hotel stay for logistics conference in Cairo.,511.14,Hotel,Monday,0,5,0,,36,True
+E-1027,Ahmed El Sayed,Logistics,2024-02-12,Travel,Hotel stay for logistics conference in Cairo.,511.14,Hotel,Monday,0,5,70,"DUPLICATE,SPLIT",32,False
+E-1042,Natalia Smirnova,Logistics,2024-02-12,Other,Shipping crates for overseas delivery.,310.87,Shipping,Monday,0,3,0,,20,True
+E-1039,Julia Fischer,Engineering,2024-02-12,Training,Registration fee for Python Bootcamp.,363.4,Registration,Monday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-02-12,Other,Shipping crates for overseas delivery.,310.87,Shipping,Monday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1027,Ahmed El Sayed,Logistics,2024-02-12,Travel,Hotel stay for logistics conference in Cairo.,511.14,Hotel,Monday,0,5,70,"DUPLICATE,SPLIT",29,False
+E-1039,Julia Fischer,Engineering,2024-02-12,Training,Registration fee for Python Bootcamp.,363.4,Registration,Monday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1005,Fatima Al Zahra,HR,2024-02-13,Training,Registration for online HR compliance course.,142.86,Registration,Tuesday,0,1,0,,20,True
+E-1005,Fatima Al Zahra,HR,2024-02-13,Training,Registration for online HR compliance course.,142.86,Registration,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1045,Emily White,Legal,2024-02-13,Training,Legal ethics workshop attendance fee.,171.83,Legal,Tuesday,0,1,0,,25,True
+E-1039,Julia Fischer,Engineering,2024-02-13,Training,Registration fee for Python Bootcamp.,484.36,Registration,Tuesday,0,4,0,,20,True
+E-1005,Fatima Al Zahra,HR,2024-02-13,Training,Registration for online HR compliance course.,142.86,Registration,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1007,Yusuf Ibrahim,IT,2024-02-13,Other,VPN subscription renewal for remote staff.,76.04,VPN,Tuesday,0,7,0,,85,True
+E-1032,Simone Martins,Procurement,2024-02-13,Office Supplies,Bulk pens and notepads for supplier meetings.,83.75,Bulk,Tuesday,0,8,0,,20,True
+E-1045,Emily White,Legal,2024-02-13,Training,Legal ethics workshop attendance fee.,171.83,Legal,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1016,John P. Carter,IT,2024-02-14,Training,Cybersecurity certification exam fee.,387.08,Cybersecurity,Wednesday,0,3,0,,20,True
+E-1035,Sunil Gupta,Finance,2024-02-14,Other,Courier service for finance documents.,18.67,Courier,Wednesday,0,1,0,,58,True
+E-1035,Sunil Gupta,Finance,2024-02-14,Other,Courier service for finance documents.,18.67,Courier,Wednesday,0,1,70,"DUPLICATE,SPLIT",38,False
+E-1031,Olga Ivanova,Engineering,2024-02-14,Other,Purchase of Jira software license.,313.88,Purchase,Wednesday,0,3,0,,21,True
+E-1031,Olga Ivanova,Engineering,2024-02-14,Other,Purchase of Jira software license.,313.88,Purchase,Wednesday,0,3,70,"DUPLICATE,SPLIT",38,False
+E-1006,Lucas Fernandes,Procurement,2024-02-14,Office Supplies,Bulk paper purchase for Q1 procurement.,445.66,Bulk,Wednesday,0,4,0,,31,True
+E-1031,Olga Ivanova,Engineering,2024-02-14,Other,Purchase of Jira software license.,313.88,Purchase,Wednesday,0,3,70,"DUPLICATE,SPLIT",33,False
+E-1035,Sunil Gupta,Finance,2024-02-14,Other,Courier service for finance documents.,18.67,Courier,Wednesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1031,Olga Ivanova,Engineering,2024-02-14,Other,Purchase of Jira software license.,313.88,Purchase,Wednesday,0,3,70,"DUPLICATE,SPLIT",39,False
+E-1016,John P. Carter,IT,2024-02-14,Training,Cybersecurity certification exam fee.,399.77,Cybersecurity,Wednesday,0,3,0,,20,True
+E-1035,Sunil Gupta,Finance,2024-02-14,Other,Courier service for finance documents.,18.67,Courier,Wednesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1012,Mikhail Ivanov,Logistics,2024-02-15,Other,Courier service for urgent shipment to Moscow.,147.05,Courier,Thursday,0,1,0,,20,True
+E-1031,Olga Ivanova,Engineering,2024-02-15,Other,Purchase of Jira software license.,383.63,Purchase,Thursday,0,3,0,,37,True
+E-1030,Khaled Mansour,Sales,2024-02-15,Travel,Parking fee at Dubai client site.,8.01,Parking,Thursday,0,8,0,,66,True
+E-1031,Olga Ivanova,Engineering,2024-02-15,Other,Purchase of Jira software license.,383.63,Purchase,Thursday,0,3,70,"DUPLICATE,SPLIT",30,False
+E-1030,Khaled Mansour,Sales,2024-02-15,Travel,Parking fee at Dubai client site.,8.01,Parking,Thursday,0,8,70,"DUPLICATE,SPLIT",46,False
+E-1021,James Williams,Sales,2024-02-16,Travel,Taxi fare for client visit in New York.,27.68,Taxi,Friday,0,2,40,DUPLICATE,20,False
+E-1032,Simone Martins,Procurement,2024-02-16,Office Supplies,Bulk pens and notepads for supplier meetings.,71.52,Bulk,Friday,0,7,0,,21,True
+E-1011,Jiahao Chen,R&D,2024-02-16,Training,Online machine learning workshop registration.,340.26,Online,Friday,0,3,0,,36,True
+E-1039,Julia Fischer,Engineering,2024-02-16,Training,Registration fee for Python Bootcamp.,436.15,Registration,Friday,0,4,0,,20,True
+E-1021,James Williams,Sales,2024-02-16,Travel,Taxi fare for client visit in New York.,27.68,Taxi,Friday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1032,Simone Martins,Procurement,2024-02-16,Office Supplies,Bulk pens and notepads for supplier meetings.,71.52,Bulk,Friday,0,7,70,"DUPLICATE,SPLIT",21,False
+E-1021,James Williams,Sales,2024-02-16,Travel,Taxi fare for client visit in New York.,27.68,Taxi,Friday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1032,Simone Martins,Procurement,2024-02-16,Office Supplies,Bulk pens and notepads for supplier meetings.,71.52,Bulk,Friday,0,7,70,"DUPLICATE,SPLIT",26,False
+E-1023,Akira Tanaka,R&D,2024-02-17,Training,Attendance fee for AI conference in Osaka.,258.91,Attendance,Saturday,0,2,20,WEEKEND,63,False
+E-1031,Olga Ivanova,Engineering,2024-02-17,Other,Purchase of Jira software license.,324.26,Purchase,Saturday,0,3,20,WEEKEND,38,False
+E-1020,Hannah Müller,Legal,2024-02-17,Meals,Business lunch with external counsel.,88.24,Business,Saturday,0,8,20,WEEKEND,20,False
+E-1034,Katarina Novak,HR,2024-02-17,Training,Purchase of corporate wellness webinar.,86.16,Purchase,Saturday,0,8,20,WEEKEND,20,False
+E-1038,Thabo Mokoena,Sales,2024-02-17,Travel,Car rental for client tour in Johannesburg.,985.17,Car,Saturday,0,9,20,WEEKEND,27,False
+E-1034,Katarina Novak,HR,2024-02-17,Training,Purchase of corporate wellness webinar.,86.16,Purchase,Saturday,0,8,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1014,Sandra Müller,Procurement,2024-02-17,Other,Mileage reimbursement for supplier site visit.,0.33,Mileage,Saturday,0,3,60,"WEEKEND,DUPLICATE",20,False
+E-1038,Thabo Mokoena,Sales,2024-02-17,Travel,Car rental for client tour in Johannesburg.,985.17,Car,Saturday,0,9,90,"WEEKEND,DUPLICATE,SPLIT",24,False
+E-1034,Katarina Novak,HR,2024-02-17,Training,Purchase of corporate wellness webinar.,86.16,Purchase,Saturday,0,8,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1014,Sandra Müller,Procurement,2024-02-17,Other,Mileage reimbursement for supplier site visit.,0.33,Mileage,Saturday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1037,Wei Zhang,R&D,2024-02-18,Office Supplies,Mouse and keyboard for research lab.,63.14,Mouse,Sunday,0,6,20,WEEKEND,75,False
+E-1037,Wei Zhang,R&D,2024-02-18,Office Supplies,Mouse and keyboard for research lab.,63.14,Mouse,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",50,False
+E-1037,Wei Zhang,R&D,2024-02-18,Office Supplies,Mouse and keyboard for research lab.,56.53,Mouse,Sunday,0,5,20,WEEKEND,45,False
+E-1031,Olga Ivanova,Engineering,2024-02-18,Other,Purchase of Jira software license.,350.17,Purchase,Sunday,0,3,20,WEEKEND,32,False
+E-1031,Olga Ivanova,Engineering,2024-02-18,Other,Purchase of Jira software license.,350.17,Purchase,Sunday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",28,False
+E-1037,Wei Zhang,R&D,2024-02-18,Office Supplies,Mouse and keyboard for research lab.,56.53,Mouse,Sunday,0,5,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1022,Lucas Moreira,Engineering,2024-02-18,Office Supplies,Mechanical keyboard for software development.,184.06,Mechanical,Sunday,0,1,20,WEEKEND,20,False
+E-1049,Mohammed Al Farsi,Logistics,2024-02-19,Other,Refreshments for warehouse staff during inventory.,54.13,Refreshments,Monday,0,5,0,,23,True
+E-1049,Mohammed Al Farsi,Logistics,2024-02-19,Other,Refreshments for warehouse staff during inventory.,54.13,Refreshments,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1032,Simone Martins,Procurement,2024-02-19,Office Supplies,Bulk pens and notepads for supplier meetings.,75.55,Bulk,Monday,0,7,40,DUPLICATE,34,False
+E-1032,Simone Martins,Procurement,2024-02-19,Office Supplies,Bulk pens and notepads for supplier meetings.,75.55,Bulk,Monday,0,7,70,"DUPLICATE,SPLIT",29,False
+E-1032,Simone Martins,Procurement,2024-02-19,Office Supplies,Bulk pens and notepads for supplier meetings.,75.55,Bulk,Monday,0,7,70,"DUPLICATE,SPLIT",35,False
+E-1049,Mohammed Al Farsi,Logistics,2024-02-19,Other,Refreshments for warehouse staff during inventory.,54.13,Refreshments,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1049,Mohammed Al Farsi,Logistics,2024-02-19,Other,Refreshments for warehouse staff during inventory.,54.13,Refreshments,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1020,Hannah Müller,Legal,2024-02-19,Meals,Business lunch with external counsel.,75.61,Business,Monday,0,7,40,DUPLICATE,20,False
+E-1020,Hannah Müller,Legal,2024-02-19,Meals,Business lunch with external counsel.,75.61,Business,Monday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1020,Hannah Müller,Legal,2024-02-19,Meals,Business lunch with external counsel.,95.87,Business,Monday,0,9,0,,20,True
+E-1049,Mohammed Al Farsi,Logistics,2024-02-19,Other,Refreshments for warehouse staff during inventory.,54.13,Refreshments,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1030,Khaled Mansour,Sales,2024-02-20,Travel,Parking fee at Dubai client site.,7.07,Parking,Tuesday,0,7,0,,46,True
+E-1030,Khaled Mansour,Sales,2024-02-20,Travel,Parking fee at Dubai client site.,7.07,Parking,Tuesday,0,7,70,"DUPLICATE,SPLIT",26,False
+E-1010,Evelyn Lee,Marketing,2024-02-20,Meals,Lunch at conference in Singapore.,32.64,Lunch,Tuesday,0,3,0,,60,True
+E-1028,Rohan Patel,IT,2024-02-20,Office Supplies,SSD upgrade for server maintenance.,326.69,SSD,Tuesday,0,3,0,,22,True
+E-1005,Fatima Al Zahra,HR,2024-02-20,Training,Registration for online HR compliance course.,131.05,Registration,Tuesday,0,1,0,,20,True
+E-1005,Fatima Al Zahra,HR,2024-02-20,Training,Registration for online HR compliance course.,90.18,Registration,Tuesday,0,9,0,,20,True
+E-1026,Maria De Souza,Procurement,2024-02-20,Office Supplies,Stationery purchase for procurement team.,50.38,Stationery,Tuesday,0,5,0,,38,True
+E-1033,David Smith,Sales,2024-02-20,Meals,Lunch with prospective client at Olive Garden.,60.53,Lunch,Tuesday,0,6,40,DUPLICATE,20,False
+E-1045,Emily White,Legal,2024-02-21,Training,Legal ethics workshop attendance fee.,226.0,Legal,Wednesday,0,2,0,,20,True
+E-1047,Sara Jensen,Marketing,2024-02-21,Meals,Client lunch at The Waterfront.,86.47,Client,Wednesday,0,8,0,,27,True
+E-1026,Maria De Souza,Procurement,2024-02-21,Office Supplies,Stationery purchase for procurement team.,40.19,Stationery,Wednesday,0,4,0,,38,True
+E-1010,Evelyn Lee,Marketing,2024-02-21,Meals,Lunch at conference in Singapore.,36.13,Lunch,Wednesday,0,3,0,,60,True
+E-1006,Lucas Fernandes,Procurement,2024-02-21,Office Supplies,Bulk paper purchase for Q1 procurement.,349.33,Bulk,Wednesday,0,3,40,DUPLICATE,20,False
+E-1042,Natalia Smirnova,Logistics,2024-02-21,Other,Shipping crates for overseas delivery.,275.88,Shipping,Wednesday,0,2,0,,20,True
+E-1023,Akira Tanaka,R&D,2024-02-21,Training,Attendance fee for AI conference in Osaka.,300.33,Attendance,Wednesday,0,3,0,,63,True
+E-1042,Natalia Smirnova,Logistics,2024-02-21,Other,Shipping crates for overseas delivery.,275.88,Shipping,Wednesday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1006,Lucas Fernandes,Procurement,2024-02-21,Office Supplies,Bulk paper purchase for Q1 procurement.,349.33,Bulk,Wednesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1006,Lucas Fernandes,Procurement,2024-02-21,Office Supplies,Bulk paper purchase for Q1 procurement.,349.33,Bulk,Wednesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-02-21,Other,Shipping crates for overseas delivery.,275.88,Shipping,Wednesday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1006,Lucas Fernandes,Procurement,2024-02-21,Office Supplies,Bulk paper purchase for Q1 procurement.,349.33,Bulk,Wednesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1015,Zanele Dlamini,Sales,2024-02-22,Travel,Flight ticket to Durban for client presentation.,1074.32,Flight,Thursday,0,1,0,,33,True
+E-1012,Mikhail Ivanov,Logistics,2024-02-22,Other,Courier service for urgent shipment to Moscow.,100.53,Courier,Thursday,0,1,0,,20,True
+E-1026,Maria De Souza,Procurement,2024-02-22,Office Supplies,Stationery purchase for procurement team.,38.89,Stationery,Thursday,0,3,40,DUPLICATE,26,False
+E-1037,Wei Zhang,R&D,2024-02-22,Office Supplies,Mouse and keyboard for research lab.,84.67,Mouse,Thursday,0,8,0,,20,True
+E-1035,Sunil Gupta,Finance,2024-02-23,Other,Courier service for finance documents.,19.26,Courier,Friday,0,1,40,DUPLICATE,20,False
+E-1022,Lucas Moreira,Engineering,2024-02-23,Office Supplies,Mechanical keyboard for software development.,149.41,Mechanical,Friday,0,1,0,,20,True
+E-1038,Thabo Mokoena,Sales,2024-02-23,Travel,Car rental for client tour in Johannesburg.,1052.2,Car,Friday,0,1,0,,30,True
+E-1035,Sunil Gupta,Finance,2024-02-23,Other,Courier service for finance documents.,19.26,Courier,Friday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1038,Thabo Mokoena,Sales,2024-02-23,Travel,Car rental for client tour in Johannesburg.,1052.2,Car,Friday,0,1,70,"DUPLICATE,SPLIT",25,False
+E-1006,Lucas Fernandes,Procurement,2024-02-24,Office Supplies,Bulk paper purchase for Q1 procurement.,362.52,Bulk,Saturday,0,3,20,WEEKEND,20,False
+E-1035,Sunil Gupta,Finance,2024-02-24,Other,Courier service for finance documents.,18.85,Courier,Saturday,0,1,60,"WEEKEND,DUPLICATE",20,False
+E-1039,Julia Fischer,Engineering,2024-02-24,Training,Registration fee for Python Bootcamp.,399.11,Registration,Saturday,0,3,20,WEEKEND,20,False
+E-1045,Emily White,Legal,2024-02-24,Training,Legal ethics workshop attendance fee.,214.84,Legal,Saturday,0,2,20,WEEKEND,20,False
+E-1035,Sunil Gupta,Finance,2024-02-24,Other,Courier service for finance documents.,16.08,Courier,Saturday,0,1,20,WEEKEND,20,False
+E-1039,Julia Fischer,Engineering,2024-02-24,Training,Registration fee for Python Bootcamp.,399.11,Registration,Saturday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1045,Emily White,Legal,2024-02-24,Training,Legal ethics workshop attendance fee.,214.84,Legal,Saturday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1031,Olga Ivanova,Engineering,2024-02-25,Other,Purchase of Jira software license.,443.04,Purchase,Sunday,0,4,20,WEEKEND,21,False
+E-1045,Emily White,Legal,2024-02-25,Training,Legal ethics workshop attendance fee.,221.77,Legal,Sunday,0,2,20,WEEKEND,20,False
+E-1037,Wei Zhang,R&D,2024-02-25,Office Supplies,Mouse and keyboard for research lab.,76.97,Mouse,Sunday,0,7,20,WEEKEND,20,False
+E-1012,Mikhail Ivanov,Logistics,2024-02-25,Other,Courier service for urgent shipment to Moscow.,87.27,Courier,Sunday,0,8,20,WEEKEND,20,False
+E-1047,Sara Jensen,Marketing,2024-02-26,Meals,Client lunch at The Waterfront.,52.94,Client,Monday,0,5,0,,27,True
+E-1012,Mikhail Ivanov,Logistics,2024-02-26,Other,Courier service for urgent shipment to Moscow.,123.56,Courier,Monday,0,1,0,,20,True
+E-1015,Zanele Dlamini,Sales,2024-02-26,Travel,Flight ticket to Durban for client presentation.,1127.43,Flight,Monday,0,1,0,,33,True
+E-1007,Yusuf Ibrahim,IT,2024-02-26,Other,VPN subscription renewal for remote staff.,88.8,VPN,Monday,0,8,0,,87,True
+E-1024,Isabel Martinez,Marketing,2024-02-27,Entertainment,Tickets for business networking event.,224.52,Tickets,Tuesday,0,2,40,DUPLICATE,20,False
+E-1005,Fatima Al Zahra,HR,2024-02-27,Training,Registration for online HR compliance course.,134.8,Registration,Tuesday,0,1,0,,20,True
+E-1049,Mohammed Al Farsi,Logistics,2024-02-27,Other,Refreshments for warehouse staff during inventory.,49.53,Refreshments,Tuesday,0,4,0,,20,True
+E-1012,Mikhail Ivanov,Logistics,2024-02-28,Other,Courier service for urgent shipment to Moscow.,93.88,Courier,Wednesday,0,9,0,,20,True
+E-1026,Maria De Souza,Procurement,2024-02-28,Office Supplies,Stationery purchase for procurement team.,32.65,Stationery,Wednesday,0,3,0,,26,True
+E-1005,Fatima Al Zahra,HR,2024-02-29,Training,Registration for online HR compliance course.,114.86,Registration,Thursday,0,1,0,,20,True
+E-1030,Khaled Mansour,Sales,2024-02-29,Travel,Parking fee at Dubai client site.,7.02,Parking,Thursday,0,7,40,DUPLICATE,20,False
+E-1028,Rohan Patel,IT,2024-02-29,Office Supplies,SSD upgrade for server maintenance.,274.91,SSD,Thursday,0,2,0,,22,True
+E-1035,Sunil Gupta,Finance,2024-03-01,Other,Courier service for finance documents.,22.43,Courier,Friday,0,2,40,DUPLICATE,20,False
+E-1041,Henry Evans,IT,2024-03-01,Other,Cable replacement for server rack.,18.32,Cable,Friday,0,1,40,DUPLICATE,20,False
+E-1026,Maria De Souza,Procurement,2024-03-01,Office Supplies,Stationery purchase for procurement team.,39.83,Stationery,Friday,0,3,40,DUPLICATE,20,False
+E-1047,Sara Jensen,Marketing,2024-03-01,Meals,Client lunch at The Waterfront.,70.6,Client,Friday,0,7,0,,27,True
+E-1049,Mohammed Al Farsi,Logistics,2024-03-01,Other,Refreshments for warehouse staff during inventory.,47.23,Refreshments,Friday,0,4,40,DUPLICATE,20,False
+E-1013,Chen Wei,R&D,2024-03-02,Other,Patent filing fee for new product prototype.,860.81,Patent,Saturday,0,8,20,WEEKEND,20,False
+E-1004,Priya Nair,Finance,2024-03-02,Meals,Team lunch after quarterly review meeting.,53.51,Team,Saturday,0,5,20,WEEKEND,20,False
+E-1016,John P. Carter,IT,2024-03-02,Training,Cybersecurity certification exam fee.,412.19,Cybersecurity,Saturday,0,4,20,WEEKEND,20,False
+E-1043,Alicia Brown,HR,2024-03-02,Meals,Lunch for HR interview panel.,42.01,Lunch,Saturday,0,4,20,WEEKEND,20,False
+E-1016,John P. Carter,IT,2024-03-02,Training,Cybersecurity certification exam fee.,412.19,Cybersecurity,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1016,John P. Carter,IT,2024-03-02,Training,Cybersecurity certification exam fee.,412.19,Cybersecurity,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1043,Alicia Brown,HR,2024-03-02,Meals,Lunch for HR interview panel.,42.01,Lunch,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1049,Mohammed Al Farsi,Logistics,2024-03-02,Other,Refreshments for warehouse staff during inventory.,63.35,Refreshments,Saturday,0,6,20,WEEKEND,20,False
+E-1035,Sunil Gupta,Finance,2024-03-03,Other,Courier service for finance documents.,17.07,Courier,Sunday,0,1,20,WEEKEND,20,False
+E-1016,John P. Carter,IT,2024-03-03,Training,Cybersecurity certification exam fee.,365.98,Cybersecurity,Sunday,0,3,20,WEEKEND,20,False
+E-1037,Wei Zhang,R&D,2024-03-03,Office Supplies,Mouse and keyboard for research lab.,96.44,Mouse,Sunday,0,9,20,WEEKEND,20,False
+E-1022,Lucas Moreira,Engineering,2024-03-03,Office Supplies,Mechanical keyboard for software development.,150.16,Mechanical,Sunday,0,1,20,WEEKEND,20,False
+E-1012,Mikhail Ivanov,Logistics,2024-03-04,Other,Courier service for urgent shipment to Moscow.,115.52,Courier,Monday,0,1,0,,20,True
+E-1044,Wei Chen,R&D,2024-03-04,Other,Lab equipment calibration fee.,207.51,Lab,Monday,0,2,0,,23,True
+E-1007,Yusuf Ibrahim,IT,2024-03-04,Other,VPN subscription renewal for remote staff.,102.28,VPN,Monday,0,1,0,,87,True
+E-1035,Sunil Gupta,Finance,2024-03-04,Other,Courier service for finance documents.,22.05,Courier,Monday,0,2,40,DUPLICATE,20,False
+E-1033,David Smith,Sales,2024-03-05,Meals,Lunch with prospective client at Olive Garden.,54.64,Lunch,Tuesday,0,5,0,,22,True
+E-1015,Zanele Dlamini,Sales,2024-03-05,Travel,Flight ticket to Durban for client presentation.,1354.1,Flight,Tuesday,0,1,0,,33,True
+E-1033,David Smith,Sales,2024-03-05,Meals,Lunch with prospective client at Olive Garden.,54.64,Lunch,Tuesday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1015,Zanele Dlamini,Sales,2024-03-05,Travel,Flight ticket to Durban for client presentation.,1354.1,Flight,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1047,Sara Jensen,Marketing,2024-03-05,Meals,Client lunch at The Waterfront.,80.36,Client,Tuesday,0,8,0,,27,True
+E-1039,Julia Fischer,Engineering,2024-03-05,Training,Registration fee for Python Bootcamp.,380.9,Registration,Tuesday,0,3,40,DUPLICATE,20,False
+E-1012,Mikhail Ivanov,Logistics,2024-03-06,Other,Courier service for urgent shipment to Moscow.,130.77,Courier,Wednesday,0,1,0,,20,True
+E-1007,Yusuf Ibrahim,IT,2024-03-06,Other,VPN subscription renewal for remote staff.,72.19,VPN,Wednesday,0,7,0,,87,True
+E-1038,Thabo Mokoena,Sales,2024-03-06,Travel,Car rental for client tour in Johannesburg.,997.29,Car,Wednesday,0,9,0,,35,True
+E-1047,Sara Jensen,Marketing,2024-03-06,Meals,Client lunch at The Waterfront.,65.0,Client,Wednesday,0,6,40,DUPLICATE,20,False
+E-1029,Tessa Liu,Finance,2024-03-07,Entertainment,Team outing at bowling alley.,510.81,Team,Thursday,0,5,0,,25,True
+E-1016,John P. Carter,IT,2024-03-07,Training,Cybersecurity certification exam fee.,337.72,Cybersecurity,Thursday,0,3,0,,20,True
+E-1050,Marta Kowalska,Finance,2024-03-08,Office Supplies,Paper and toner for Q1 reporting.,113.89,Paper,Friday,0,1,0,,36,True
+E-1015,Zanele Dlamini,Sales,2024-03-08,Travel,Flight ticket to Durban for client presentation.,1043.91,Flight,Friday,0,1,0,,20,True
+E-1022,Lucas Moreira,Engineering,2024-03-08,Office Supplies,Mechanical keyboard for software development.,142.36,Mechanical,Friday,0,1,0,,20,True
+E-1050,Marta Kowalska,Finance,2024-03-08,Office Supplies,Paper and toner for Q1 reporting.,113.89,Paper,Friday,0,1,70,"DUPLICATE,SPLIT",30,False
+E-1050,Marta Kowalska,Finance,2024-03-09,Office Supplies,Paper and toner for Q1 reporting.,123.89,Paper,Saturday,0,1,20,WEEKEND,20,False
+E-1026,Maria De Souza,Procurement,2024-03-09,Office Supplies,Stationery purchase for procurement team.,46.39,Stationery,Saturday,0,4,20,WEEKEND,20,False
+E-1012,Mikhail Ivanov,Logistics,2024-03-09,Other,Courier service for urgent shipment to Moscow.,105.13,Courier,Saturday,0,1,20,WEEKEND,20,False
+E-1008,Sophia Rossi,Legal,2024-03-09,Entertainment,"Client entertainment at The Ivy, London.",371.7,Client,Saturday,0,3,20,WEEKEND,20,False
+E-1006,Lucas Fernandes,Procurement,2024-03-10,Office Supplies,Bulk paper purchase for Q1 procurement.,304.68,Bulk,Sunday,0,3,20,WEEKEND,20,False
+E-1002,Linda Zhang,Engineering,2024-03-10,Office Supplies,Purchase of USB-C adapters for team laptops.,68.86,Purchase,Sunday,0,6,20,WEEKEND,20,False
+E-1046,Giuseppe Ricci,Engineering,2024-03-10,Other,Replacement power tools for workshop.,160.23,Replacement,Sunday,0,1,20,WEEKEND,20,False
+E-1003,Jean-Luc Moreau,Marketing,2024-03-11,Entertainment,"Client dinner at Le Gourmet, Paris.",209.28,Client,Monday,0,2,0,,85,True
+E-1015,Zanele Dlamini,Sales,2024-03-11,Travel,Flight ticket to Durban for client presentation.,1143.65,Flight,Monday,0,1,0,,20,True
+E-1015,Zanele Dlamini,Sales,2024-03-11,Travel,Flight ticket to Durban for client presentation.,1143.65,Flight,Monday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1003,Jean-Luc Moreau,Marketing,2024-03-11,Entertainment,"Client dinner at Le Gourmet, Paris.",209.28,Client,Monday,0,2,70,"DUPLICATE,SPLIT",65,False
+E-1015,Zanele Dlamini,Sales,2024-03-11,Travel,Flight ticket to Durban for client presentation.,1143.65,Flight,Monday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1003,Jean-Luc Moreau,Marketing,2024-03-11,Entertainment,"Client dinner at Le Gourmet, Paris.",209.28,Client,Monday,0,2,70,"DUPLICATE,SPLIT",45,False
+E-1002,Linda Zhang,Engineering,2024-03-11,Office Supplies,New monitors for software engineers.,504.9,New,Monday,0,5,0,,20,True
+E-1002,Linda Zhang,Engineering,2024-03-11,Office Supplies,New monitors for software engineers.,504.9,New,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1002,Linda Zhang,Engineering,2024-03-11,Office Supplies,New monitors for software engineers.,504.9,New,Monday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1001,Samuel L. Miller,Sales,2024-03-12,Travel,"Flight to client meeting in Houston, United States.",540.38,Flight,Tuesday,0,5,0,,28,True
+E-1045,Emily White,Legal,2024-03-12,Training,Legal ethics workshop attendance fee.,186.48,Legal,Tuesday,0,1,0,,23,True
+E-1045,Emily White,Legal,2024-03-12,Training,Legal ethics workshop attendance fee.,186.48,Legal,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1045,Emily White,Legal,2024-03-12,Training,Legal ethics workshop attendance fee.,186.48,Legal,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1001,Samuel L. Miller,Sales,2024-03-12,Travel,"Flight to client meeting in Houston, United States.",540.38,Flight,Tuesday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1045,Emily White,Legal,2024-03-12,Training,Legal ethics workshop attendance fee.,186.48,Legal,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1001,Samuel L. Miller,Sales,2024-03-12,Travel,"Flight to client meeting in Houston, United States.",540.38,Flight,Tuesday,0,5,70,"DUPLICATE,SPLIT",20,False
+E-1007,Yusuf Ibrahim,IT,2024-03-12,Other,VPN subscription renewal for remote staff.,134.09,VPN,Tuesday,0,1,0,,87,True
+E-1008,Sophia Rossi,Legal,2024-03-13,Entertainment,"Client entertainment at The Ivy, London.",459.24,Client,Wednesday,0,4,0,,20,True
+E-1018,Elena Garcia,HR,2024-03-13,Meals,Catering for HR department meeting.,101.59,Catering,Wednesday,0,1,0,,85,True
+E-1012,Mikhail Ivanov,Logistics,2024-03-13,Other,Courier service for urgent shipment to Moscow.,108.76,Courier,Wednesday,0,1,0,,20,True
+E-1040,Megan O'Brien,Marketing,2024-03-13,Entertainment,Event sponsorship for local startup meet.,2350.3,Event,Wednesday,0,2,0,,68,True
+E-1014,Sandra Müller,Procurement,2024-03-14,Other,Mileage reimbursement for supplier site visit.,0.41,Mileage,Thursday,0,4,40,DUPLICATE,20,False
+E-1013,Chen Wei,R&D,2024-03-14,Other,Patent filing fee for new product prototype.,756.65,Patent,Thursday,0,7,0,,22,True
+E-1012,Mikhail Ivanov,Logistics,2024-03-14,Other,Courier service for urgent shipment to Moscow.,111.11,Courier,Thursday,0,1,40,DUPLICATE,20,False
+E-1013,Chen Wei,R&D,2024-03-14,Other,Patent filing fee for new product prototype.,756.65,Patent,Thursday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1035,Sunil Gupta,Finance,2024-03-14,Other,Courier service for finance documents.,23.69,Courier,Thursday,0,2,0,,20,True
+E-1029,Tessa Liu,Finance,2024-03-14,Entertainment,Team outing at bowling alley.,485.55,Team,Thursday,0,4,0,,25,True
+E-1018,Elena Garcia,HR,2024-03-14,Meals,Catering for HR department meeting.,95.12,Catering,Thursday,0,9,0,,85,True
+E-1013,Chen Wei,R&D,2024-03-14,Other,Patent filing fee for new product prototype.,756.65,Patent,Thursday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1018,Elena Garcia,HR,2024-03-14,Meals,Catering for HR department meeting.,95.12,Catering,Thursday,0,9,70,"DUPLICATE,SPLIT",65,False
+E-1013,Chen Wei,R&D,2024-03-14,Other,Patent filing fee for new product prototype.,756.65,Patent,Thursday,0,7,70,"DUPLICATE,SPLIT",20,False
+E-1012,Mikhail Ivanov,Logistics,2024-03-15,Other,Courier service for urgent shipment to Moscow.,102.56,Courier,Friday,0,1,0,,20,True
+E-1022,Lucas Moreira,Engineering,2024-03-16,Office Supplies,Mechanical keyboard for software development.,117.69,Mechanical,Saturday,0,1,60,"WEEKEND,DUPLICATE",20,False
+E-1004,Priya Nair,Finance,2024-03-16,Meals,Team lunch after quarterly review meeting.,48.2,Team,Saturday,0,4,60,"WEEKEND,DUPLICATE",20,False
+E-1026,Maria De Souza,Procurement,2024-03-17,Office Supplies,Stationery purchase for procurement team.,38.42,Stationery,Sunday,0,3,60,"WEEKEND,DUPLICATE",20,False
+E-1020,Hannah Müller,Legal,2024-03-17,Meals,Business lunch with external counsel.,69.42,Business,Sunday,0,6,20,WEEKEND,20,False
+E-1026,Maria De Souza,Procurement,2024-03-17,Office Supplies,Stationery purchase for procurement team.,38.42,Stationery,Sunday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1020,Hannah Müller,Legal,2024-03-17,Meals,Business lunch with external counsel.,69.42,Business,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1007,Yusuf Ibrahim,IT,2024-03-17,Other,VPN subscription renewal for remote staff.,92.67,VPN,Sunday,0,9,20,WEEKEND,82,False
+E-1026,Maria De Souza,Procurement,2024-03-17,Office Supplies,Stationery purchase for procurement team.,38.42,Stationery,Sunday,0,3,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1020,Hannah Müller,Legal,2024-03-17,Meals,Business lunch with external counsel.,69.42,Business,Sunday,0,6,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1017,Yuki Sato,Engineering,2024-03-19,Other,Taxi fare for client on-site visit in Tokyo.,33.01,Taxi,Tuesday,0,3,0,,36,True
+E-1007,Yusuf Ibrahim,IT,2024-03-19,Other,VPN subscription renewal for remote staff.,104.19,VPN,Tuesday,0,1,0,,82,True
+E-1046,Giuseppe Ricci,Engineering,2024-03-19,Other,Replacement power tools for workshop.,186.08,Replacement,Tuesday,0,1,0,,20,True
+E-1024,Isabel Martinez,Marketing,2024-03-19,Entertainment,Tickets for business networking event.,165.8,Tickets,Tuesday,0,1,0,,23,True
+E-1046,Giuseppe Ricci,Engineering,2024-03-19,Other,Replacement power tools for workshop.,186.08,Replacement,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1046,Giuseppe Ricci,Engineering,2024-03-19,Other,Replacement power tools for workshop.,186.08,Replacement,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1046,Giuseppe Ricci,Engineering,2024-03-19,Other,Replacement power tools for workshop.,186.08,Replacement,Tuesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1007,Yusuf Ibrahim,IT,2024-03-19,Other,VPN subscription renewal for remote staff.,104.19,VPN,Tuesday,0,1,70,"DUPLICATE,SPLIT",62,False
+E-1017,Yuki Sato,Engineering,2024-03-19,Other,Taxi fare for client on-site visit in Tokyo.,33.01,Taxi,Tuesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1007,Yusuf Ibrahim,IT,2024-03-19,Other,VPN subscription renewal for remote staff.,104.19,VPN,Tuesday,0,1,70,"DUPLICATE,SPLIT",42,False
+E-1026,Maria De Souza,Procurement,2024-03-20,Office Supplies,Stationery purchase for procurement team.,46.66,Stationery,Wednesday,0,4,40,DUPLICATE,20,False
+E-1045,Emily White,Legal,2024-03-20,Training,Legal ethics workshop attendance fee.,225.31,Legal,Wednesday,0,2,0,,20,True
+E-1007,Yusuf Ibrahim,IT,2024-03-20,Other,VPN subscription renewal for remote staff.,103.61,VPN,Wednesday,0,1,0,,42,True
+E-1008,Sophia Rossi,Legal,2024-03-20,Entertainment,"Client entertainment at The Ivy, London.",340.16,Client,Wednesday,0,3,0,,20,True
+E-1008,Sophia Rossi,Legal,2024-03-20,Entertainment,"Client entertainment at The Ivy, London.",373.56,Client,Wednesday,0,3,0,,20,True
+E-1017,Yuki Sato,Engineering,2024-03-20,Other,Taxi fare for client on-site visit in Tokyo.,32.07,Taxi,Wednesday,0,3,0,,20,True
+E-1046,Giuseppe Ricci,Engineering,2024-03-21,Other,Replacement power tools for workshop.,186.34,Replacement,Thursday,0,1,40,DUPLICATE,20,False
+E-1010,Evelyn Lee,Marketing,2024-03-21,Meals,Lunch at conference in Singapore.,45.23,Lunch,Thursday,0,4,0,,63,True
+E-1013,Chen Wei,R&D,2024-03-21,Other,Patent filing fee for new product prototype.,953.36,Patent,Thursday,0,9,0,,20,True
+E-1002,Linda Zhang,Engineering,2024-03-22,Office Supplies,New monitors for software engineers.,495.05,New,Friday,0,4,0,,22,True
+E-1018,Elena Garcia,HR,2024-03-22,Meals,Catering for HR department meeting.,83.92,Catering,Friday,0,8,0,,65,True
+E-1018,Elena Garcia,HR,2024-03-22,Meals,Catering for HR department meeting.,83.92,Catering,Friday,0,8,70,"DUPLICATE,SPLIT",45,False
+E-1038,Thabo Mokoena,Sales,2024-03-22,Travel,Car rental for client tour in Johannesburg.,1020.11,Car,Friday,0,1,0,,26,True
+E-1015,Zanele Dlamini,Sales,2024-03-22,Travel,Flight ticket to Durban for client presentation.,1037.42,Flight,Friday,0,1,0,,22,True
+E-1038,Thabo Mokoena,Sales,2024-03-22,Travel,Car rental for client tour in Johannesburg.,1020.11,Car,Friday,0,1,70,"DUPLICATE,SPLIT",25,False
+E-1038,Thabo Mokoena,Sales,2024-03-22,Travel,Car rental for client tour in Johannesburg.,1020.11,Car,Friday,0,1,70,"DUPLICATE,SPLIT",23,False
+E-1044,Wei Chen,R&D,2024-03-23,Other,Lab equipment calibration fee.,242.9,Lab,Saturday,0,2,20,WEEKEND,20,False
+E-1012,Mikhail Ivanov,Logistics,2024-03-23,Other,Courier service for urgent shipment to Moscow.,102.79,Courier,Saturday,0,1,60,"WEEKEND,DUPLICATE",20,False
+E-1018,Elena Garcia,HR,2024-03-23,Meals,Catering for HR department meeting.,84.02,Catering,Saturday,0,8,60,"WEEKEND,DUPLICATE",28,False
+E-1040,Megan O'Brien,Marketing,2024-03-24,Entertainment,Event sponsorship for local startup meet.,2628.0,Event,Sunday,0,2,20,WEEKEND,63,False
+E-1001,Samuel L. Miller,Sales,2024-03-24,Travel,"Flight to client meeting in Houston, United States.",483.41,Flight,Sunday,0,4,20,WEEKEND,20,False
+E-1040,Megan O'Brien,Marketing,2024-03-24,Entertainment,Event sponsorship for local startup meet.,3281.87,Event,Sunday,0,3,20,WEEKEND,58,False
+E-1050,Marta Kowalska,Finance,2024-03-25,Office Supplies,Paper and toner for Q1 reporting.,100.06,Paper,Monday,0,1,0,,35,True
+E-1007,Yusuf Ibrahim,IT,2024-03-25,Other,VPN subscription renewal for remote staff.,96.54,VPN,Monday,0,9,0,,42,True
+E-1010,Evelyn Lee,Marketing,2024-03-25,Meals,Lunch at conference in Singapore.,36.68,Lunch,Monday,0,3,0,,63,True
+E-1020,Hannah Müller,Legal,2024-03-26,Meals,Business lunch with external counsel.,66.84,Business,Tuesday,0,6,0,,20,True
+E-1018,Elena Garcia,HR,2024-03-26,Meals,Catering for HR department meeting.,81.86,Catering,Tuesday,0,8,0,,28,True
+E-1018,Elena Garcia,HR,2024-03-26,Meals,Catering for HR department meeting.,81.86,Catering,Tuesday,0,8,70,"DUPLICATE,SPLIT",20,False
+E-1046,Giuseppe Ricci,Engineering,2024-03-26,Other,Replacement power tools for workshop.,190.16,Replacement,Tuesday,0,1,0,,20,True
+E-1015,Zanele Dlamini,Sales,2024-03-27,Travel,Flight ticket to Durban for client presentation.,1161.99,Flight,Wednesday,0,1,0,,22,True
+E-1004,Priya Nair,Finance,2024-03-27,Meals,Team lunch after quarterly review meeting.,52.94,Team,Wednesday,0,5,0,,22,True
+E-1038,Thabo Mokoena,Sales,2024-03-27,Travel,Car rental for client tour in Johannesburg.,830.13,Car,Wednesday,0,8,0,,20,True
+E-1042,Natalia Smirnova,Logistics,2024-03-27,Other,Shipping crates for overseas delivery.,362.91,Shipping,Wednesday,0,3,0,,23,True
+E-1042,Natalia Smirnova,Logistics,2024-03-27,Other,Shipping crates for overseas delivery.,362.91,Shipping,Wednesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1029,Tessa Liu,Finance,2024-03-27,Entertainment,Team outing at bowling alley.,399.98,Team,Wednesday,0,3,0,,27,True
+E-1029,Tessa Liu,Finance,2024-03-27,Entertainment,Team outing at bowling alley.,399.98,Team,Wednesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1042,Natalia Smirnova,Logistics,2024-03-27,Other,Shipping crates for overseas delivery.,362.91,Shipping,Wednesday,0,3,70,"DUPLICATE,SPLIT",20,False
+E-1029,Tessa Liu,Finance,2024-03-28,Entertainment,Team outing at bowling alley.,377.34,Team,Thursday,0,3,0,,20,True
+E-1046,Giuseppe Ricci,Engineering,2024-03-28,Other,Replacement power tools for workshop.,160.31,Replacement,Thursday,0,1,40,DUPLICATE,20,False
+E-1004,Priya Nair,Finance,2024-03-28,Meals,Team lunch after quarterly review meeting.,60.19,Team,Thursday,0,6,40,DUPLICATE,20,False
+E-1004,Priya Nair,Finance,2024-03-28,Meals,Team lunch after quarterly review meeting.,69.98,Team,Thursday,0,6,0,,20,True
+E-1015,Zanele Dlamini,Sales,2024-03-29,Travel,Flight ticket to Durban for client presentation.,997.41,Flight,Friday,0,9,0,,22,True
+E-1026,Maria De Souza,Procurement,2024-03-29,Office Supplies,Stationery purchase for procurement team.,46.49,Stationery,Friday,0,4,40,DUPLICATE,20,False
+E-1008,Sophia Rossi,Legal,2024-03-29,Entertainment,"Client entertainment at The Ivy, London.",361.97,Client,Friday,0,3,0,,20,True
+E-1003,Jean-Luc Moreau,Marketing,2024-03-30,Entertainment,"Client dinner at Le Gourmet, Paris.",206.5,Client,Saturday,0,2,20,WEEKEND,40,False
+E-1048,Danielle Dubois,Legal,2024-03-30,Entertainment,Theatre tickets for client entertainment.,163.73,Theatre,Saturday,0,1,20,WEEKEND,20,False
+E-1016,John P. Carter,IT,2024-03-30,Training,Cybersecurity certification exam fee.,423.04,Cybersecurity,Saturday,0,4,20,WEEKEND,20,False
+E-1048,Danielle Dubois,Legal,2024-03-30,Entertainment,Theatre tickets for client entertainment.,163.73,Theatre,Saturday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1016,John P. Carter,IT,2024-03-30,Training,Cybersecurity certification exam fee.,423.04,Cybersecurity,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1016,John P. Carter,IT,2024-03-30,Training,Cybersecurity certification exam fee.,423.04,Cybersecurity,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1016,John P. Carter,IT,2024-03-30,Training,Cybersecurity certification exam fee.,423.04,Cybersecurity,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1047,Sara Jensen,Marketing,2024-03-30,Meals,Client lunch at The Waterfront.,80.08,Client,Saturday,0,8,60,"WEEKEND,DUPLICATE",20,False
+E-1016,John P. Carter,IT,2024-03-30,Training,Cybersecurity certification exam fee.,423.04,Cybersecurity,Saturday,0,4,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1013,Chen Wei,R&D,2024-03-30,Other,Patent filing fee for new product prototype.,716.65,Patent,Saturday,0,7,20,WEEKEND,20,False
+E-1047,Sara Jensen,Marketing,2024-03-30,Meals,Client lunch at The Waterfront.,80.08,Client,Saturday,0,8,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1013,Chen Wei,R&D,2024-03-30,Other,Patent filing fee for new product prototype.,716.65,Patent,Saturday,0,7,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1003,Jean-Luc Moreau,Marketing,2024-03-30,Entertainment,"Client dinner at Le Gourmet, Paris.",206.5,Client,Saturday,0,2,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1045,Emily White,Legal,2024-03-31,Training,Legal ethics workshop attendance fee.,164.33,Legal,Sunday,0,1,20,WEEKEND,20,False
+E-1003,Jean-Luc Moreau,Marketing,2024-03-31,Entertainment,"Client dinner at Le Gourmet, Paris.",290.49,Client,Sunday,0,2,20,WEEKEND,20,False
+E-1018,Elena Garcia,HR,2024-03-31,Meals,Catering for HR department meeting.,95.97,Catering,Sunday,0,9,20,WEEKEND,20,False
+E-1002,Linda Zhang,Engineering,2024-04-01,Office Supplies,Purchase of USB-C adapters for team laptops.,92.95,Purchase,Monday,0,9,40,DUPLICATE,20,False
+E-1026,Maria De Souza,Procurement,2024-04-01,Office Supplies,Stationery purchase for procurement team.,30.87,Stationery,Monday,0,3,0,,20,True
+E-1043,Alicia Brown,HR,2024-04-01,Meals,Lunch for HR interview panel.,51.97,Lunch,Monday,0,5,0,,23,True
+E-1007,Yusuf Ibrahim,IT,2024-04-01,Other,VPN subscription renewal for remote staff.,84.92,VPN,Monday,0,8,0,,42,True
+E-1007,Yusuf Ibrahim,IT,2024-04-01,Other,VPN subscription renewal for remote staff.,84.92,VPN,Monday,0,8,70,"DUPLICATE,SPLIT",22,False
+E-1007,Yusuf Ibrahim,IT,2024-04-01,Other,VPN subscription renewal for remote staff.,84.92,VPN,Monday,0,8,70,"DUPLICATE,SPLIT",20,False
+E-1002,Linda Zhang,Engineering,2024-04-01,Office Supplies,Purchase of USB-C adapters for team laptops.,115.94,Purchase,Monday,0,1,0,,20,True
+E-1023,Akira Tanaka,R&D,2024-04-01,Training,Attendance fee for AI conference in Osaka.,297.41,Attendance,Monday,0,2,0,,66,True
+E-1007,Yusuf Ibrahim,IT,2024-04-01,Other,VPN subscription renewal for remote staff.,84.92,VPN,Monday,0,8,70,"DUPLICATE,SPLIT",20,False
+E-1034,Katarina Novak,HR,2024-04-01,Training,Purchase of corporate wellness webinar.,82.13,Purchase,Monday,0,8,40,DUPLICATE,20,False
+E-1024,Isabel Martinez,Marketing,2024-04-01,Entertainment,Tickets for business networking event.,185.77,Tickets,Monday,0,1,0,,25,True
+E-1002,Linda Zhang,Engineering,2024-04-01,Office Supplies,Purchase of USB-C adapters for team laptops.,92.95,Purchase,Monday,0,9,70,"DUPLICATE,SPLIT",20,False
+E-1018,Elena Garcia,HR,2024-04-02,Meals,Catering for HR department meeting.,69.44,Catering,Tuesday,0,6,0,,20,True
+E-1001,Samuel L. Miller,Sales,2024-04-02,Travel,"Flight to client meeting in Houston, United States.",457.48,Flight,Tuesday,0,4,0,,20,True
+E-1024,Isabel Martinez,Marketing,2024-04-03,Entertainment,Tickets for business networking event.,212.3,Tickets,Wednesday,0,2,0,,25,True
+E-1036,Nina Scholz,Legal,2024-04-03,Other,Notarization fee for contract execution.,126.88,Notarization,Wednesday,0,1,0,,73,True
+E-1013,Chen Wei,R&D,2024-04-03,Other,Patent filing fee for new product prototype.,591.53,Patent,Wednesday,0,5,0,,20,True
+E-1003,Jean-Luc Moreau,Marketing,2024-04-04,Entertainment,"Client dinner at Le Gourmet, Paris.",228.3,Client,Thursday,0,2,0,,20,True
+E-1030,Khaled Mansour,Sales,2024-04-04,Travel,Parking fee at Dubai client site.,10.09,Parking,Thursday,0,1,40,DUPLICATE,20,False
+E-1026,Maria De Souza,Procurement,2024-04-04,Office Supplies,Stationery purchase for procurement team.,33.99,Stationery,Thursday,0,3,0,,20,True
+E-1040,Megan O'Brien,Marketing,2024-04-05,Entertainment,Event sponsorship for local startup meet.,2596.24,Event,Friday,0,2,0,,60,True
+E-1003,Jean-Luc Moreau,Marketing,2024-04-05,Entertainment,"Client dinner at Le Gourmet, Paris.",243.35,Client,Friday,0,2,0,,20,True
+E-1045,Emily White,Legal,2024-04-05,Training,Legal ethics workshop attendance fee.,132.79,Legal,Friday,0,1,0,,20,True
+E-1007,Yusuf Ibrahim,IT,2024-04-05,Other,VPN subscription renewal for remote staff.,98.37,VPN,Friday,0,9,0,,20,True
+E-1007,Yusuf Ibrahim,IT,2024-04-05,Other,VPN subscription renewal for remote staff.,98.37,VPN,Friday,0,9,70,"DUPLICATE,SPLIT",20,False
+E-1001,Samuel L. Miller,Sales,2024-04-05,Travel,"Flight to client meeting in Houston, United States.",403.58,Flight,Friday,0,4,0,,20,True
+E-1008,Sophia Rossi,Legal,2024-04-06,Entertainment,"Client entertainment at The Ivy, London.",462.89,Client,Saturday,0,4,20,WEEKEND,20,False
+E-1029,Tessa Liu,Finance,2024-04-06,Entertainment,Team outing at bowling alley.,482.27,Team,Saturday,0,4,20,WEEKEND,20,False
+E-1001,Samuel L. Miller,Sales,2024-04-07,Travel,"Flight to client meeting in Houston, United States.",550.48,Flight,Sunday,0,5,20,WEEKEND,20,False
+E-1007,Yusuf Ibrahim,IT,2024-04-07,Other,VPN subscription renewal for remote staff.,104.09,VPN,Sunday,0,1,60,"WEEKEND,DUPLICATE",20,False
+E-1029,Tessa Liu,Finance,2024-04-08,Entertainment,Team outing at bowling alley.,412.93,Team,Monday,0,4,0,,20,True
+E-1043,Alicia Brown,HR,2024-04-08,Meals,Lunch for HR interview panel.,50.28,Lunch,Monday,0,5,40,DUPLICATE,20,False
+E-1029,Tessa Liu,Finance,2024-04-09,Entertainment,Team outing at bowling alley.,447.33,Team,Tuesday,0,4,0,,20,True
+E-1050,Marta Kowalska,Finance,2024-04-09,Office Supplies,Paper and toner for Q1 reporting.,121.95,Paper,Tuesday,0,1,0,,26,True
+E-1043,Alicia Brown,HR,2024-04-10,Meals,Lunch for HR interview panel.,40.49,Lunch,Wednesday,0,4,0,,20,True
+E-1020,Hannah Müller,Legal,2024-04-10,Meals,Business lunch with external counsel.,65.93,Business,Wednesday,0,6,0,,23,True
+E-1035,Sunil Gupta,Finance,2024-04-10,Other,Courier service for finance documents.,17.75,Courier,Wednesday,0,1,0,,23,True
+E-1043,Alicia Brown,HR,2024-04-10,Meals,Lunch for HR interview panel.,40.49,Lunch,Wednesday,0,4,70,"DUPLICATE,SPLIT",20,False
+E-1020,Hannah Müller,Legal,2024-04-10,Meals,Business lunch with external counsel.,68.32,Business,Wednesday,0,6,0,,23,True
+E-1035,Sunil Gupta,Finance,2024-04-10,Other,Courier service for finance documents.,17.75,Courier,Wednesday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1020,Hannah Müller,Legal,2024-04-10,Meals,Business lunch with external counsel.,65.93,Business,Wednesday,0,6,70,"DUPLICATE,SPLIT",20,False
+E-1002,Linda Zhang,Engineering,2024-04-11,Office Supplies,New monitors for software engineers.,602.19,New,Thursday,0,6,0,,20,True
+E-1029,Tessa Liu,Finance,2024-04-11,Entertainment,Team outing at bowling alley.,429.75,Team,Thursday,0,4,0,,20,True
+E-1044,Wei Chen,R&D,2024-04-11,Other,Lab equipment calibration fee.,245.02,Lab,Thursday,0,2,0,,23,True
+E-1046,Giuseppe Ricci,Engineering,2024-04-12,Other,Replacement power tools for workshop.,198.54,Replacement,Friday,0,1,0,,23,True
+E-1008,Sophia Rossi,Legal,2024-04-12,Entertainment,"Client entertainment at The Ivy, London.",412.29,Client,Friday,0,4,0,,20,True
+E-1046,Giuseppe Ricci,Engineering,2024-04-12,Other,Replacement power tools for workshop.,198.54,Replacement,Friday,0,1,70,"DUPLICATE,SPLIT",20,False
+E-1008,Sophia Rossi,Legal,2024-04-12,Entertainment,"Client entertainment at The Ivy, London.",412.29,Client,Friday,0,4,70,"DUPLICATE,SPLIT",20,False
+E-1021,James Williams,Sales,2024-04-12,Travel,Taxi fare for client visit in New York.,29.13,Taxi,Friday,0,2,0,,23,True
+E-1030,Khaled Mansour,Sales,2024-04-12,Travel,Parking fee at Dubai client site.,7.34,Parking,Friday,0,7,40,DUPLICATE,20,False
+E-1024,Isabel Martinez,Marketing,2024-04-13,Entertainment,Tickets for business networking event.,175.44,Tickets,Saturday,0,1,20,WEEKEND,20,False
+E-1002,Linda Zhang,Engineering,2024-04-13,Office Supplies,New monitors for software engineers.,473.45,New,Saturday,0,4,20,WEEKEND,20,False
+E-1004,Priya Nair,Finance,2024-04-15,Meals,Team lunch after quarterly review meeting.,75.31,Team,Monday,0,7,40,DUPLICATE,20,False
+E-1026,Maria De Souza,Procurement,2024-04-15,Office Supplies,Stationery purchase for procurement team.,55.45,Stationery,Monday,0,5,0,,22,True
+E-1001,Samuel L. Miller,Sales,2024-04-15,Travel,"Flight to client meeting in Houston, United States.",511.46,Flight,Monday,0,5,0,,20,True
+E-1002,Linda Zhang,Engineering,2024-04-15,Office Supplies,Purchase of USB-C adapters for team laptops.,84.76,Purchase,Monday,0,8,40,DUPLICATE,20,False
+E-1004,Priya Nair,Finance,2024-04-15,Meals,Team lunch after quarterly review meeting.,58.22,Team,Monday,0,5,0,,20,True
+E-1003,Jean-Luc Moreau,Marketing,2024-04-16,Entertainment,"Client dinner at Le Gourmet, Paris.",231.19,Client,Tuesday,0,2,0,,22,True
+E-1037,Wei Zhang,R&D,2024-04-16,Office Supplies,Mouse and keyboard for research lab.,68.87,Mouse,Tuesday,0,6,0,,23,True
+E-1046,Giuseppe Ricci,Engineering,2024-04-16,Other,Replacement power tools for workshop.,246.76,Replacement,Tuesday,0,2,0,,20,True
+E-1003,Jean-Luc Moreau,Marketing,2024-04-16,Entertainment,"Client dinner at Le Gourmet, Paris.",231.19,Client,Tuesday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1046,Giuseppe Ricci,Engineering,2024-04-16,Other,Replacement power tools for workshop.,246.76,Replacement,Tuesday,0,2,70,"DUPLICATE,SPLIT",20,False
+E-1010,Evelyn Lee,Marketing,2024-04-18,Meals,Lunch at conference in Singapore.,33.0,Lunch,Thursday,0,3,40,DUPLICATE,51,False
+E-1025,Rajiv Kumar,Finance,2024-04-19,Other,Bank charges for international wire transfer.,21.54,Bank,Friday,0,2,40,DUPLICATE,20,False
+E-1046,Giuseppe Ricci,Engineering,2024-04-19,Other,Replacement power tools for workshop.,320.69,Replacement,Friday,0,3,0,,20,True
+E-1007,Yusuf Ibrahim,IT,2024-04-19,Other,VPN subscription renewal for remote staff.,84.38,VPN,Friday,0,8,0,,22,True
+E-1024,Isabel Martinez,Marketing,2024-04-20,Entertainment,Tickets for business networking event.,185.14,Tickets,Saturday,0,1,20,WEEKEND,20,False
+E-1021,James Williams,Sales,2024-04-20,Travel,Taxi fare for client visit in New York.,25.52,Taxi,Saturday,0,2,60,"WEEKEND,DUPLICATE",20,False
+E-1045,Emily White,Legal,2024-04-20,Training,Legal ethics workshop attendance fee.,178.19,Legal,Saturday,0,1,20,WEEKEND,20,False
+E-1024,Isabel Martinez,Marketing,2024-04-20,Entertainment,Tickets for business networking event.,185.14,Tickets,Saturday,0,1,90,"WEEKEND,DUPLICATE,SPLIT",20,False
+E-1008,Sophia Rossi,Legal,2024-04-22,Entertainment,"Client entertainment at The Ivy, London.",414.88,Client,Monday,0,4,0,,20,True
+E-1021,James Williams,Sales,2024-04-22,Travel,Taxi fare for client visit in New York.,28.33,Taxi,Monday,0,2,40,DUPLICATE,20,False
+E-1025,Rajiv Kumar,Finance,2024-04-22,Other,Bank charges for international wire transfer.,27.83,Bank,Monday,0,2,0,,20,True
+E-1037,Wei Zhang,R&D,2024-04-23,Office Supplies,Mouse and keyboard for research lab.,64.31,Mouse,Tuesday,0,6,0,,23,True
+E-1030,Khaled Mansour,Sales,2024-04-24,Travel,Parking fee at Dubai client site.,8.73,Parking,Wednesday,0,8,0,,22,True
+E-1030,Khaled Mansour,Sales,2024-04-24,Travel,Parking fee at Dubai client site.,8.73,Parking,Wednesday,0,8,70,"DUPLICATE,SPLIT",20,False
+E-1030,Khaled Mansour,Sales,2024-04-24,Travel,Parking fee at Dubai client site.,8.68,Parking,Wednesday,0,8,70,"DUPLICATE,SPLIT",20,False
+E-1002,Linda Zhang,Engineering,2024-04-25,Office Supplies,Purchase of USB-C adapters for team laptops.,82.93,Purchase,Thursday,0,8,0,,20,True
+E-1020,Hannah Müller,Legal,2024-04-25,Meals,Business lunch with external counsel.,64.03,Business,Thursday,0,6,0,,23,True
+E-1030,Khaled Mansour,Sales,2024-04-25,Travel,Parking fee at Dubai client site.,10.2,Parking,Thursday,0,1,40,DUPLICATE,20,False
+E-1037,Wei Zhang,R&D,2024-04-26,Office Supplies,Mouse and keyboard for research lab.,72.21,Mouse,Friday,0,7,0,,23,True
+E-1025,Rajiv Kumar,Finance,2024-04-28,Other,Bank charges for international wire transfer.,22.53,Bank,Sunday,0,2,20,WEEKEND,20,False
+E-1043,Alicia Brown,HR,2024-04-30,Meals,Lunch for HR interview panel.,38.06,Lunch,Tuesday,0,3,0,,23,True
+E-1024,Isabel Martinez,Marketing,2024-05-01,Entertainment,Tickets for business networking event.,183.85,Tickets,Wednesday,0,1,0,,22,True
+E-1029,Tessa Liu,Finance,2024-05-01,Entertainment,Team outing at bowling alley.,503.69,Team,Wednesday,0,5,0,,23,True
+E-1037,Wei Zhang,R&D,2024-05-02,Office Supplies,Mouse and keyboard for research lab.,64.29,Mouse,Thursday,0,6,40,DUPLICATE,20,False
+E-1046,Giuseppe Ricci,Engineering,2024-05-02,Other,Replacement power tools for workshop.,241.42,Replacement,Thursday,0,2,0,,22,True
+E-1030,Khaled Mansour,Sales,2024-05-02,Travel,Parking fee at Dubai client site.,6.42,Parking,Thursday,0,6,0,,20,True
+E-1037,Wei Zhang,R&D,2024-05-02,Office Supplies,Mouse and keyboard for research lab.,64.29,Mouse,Thursday,0,6,70,"DUPLICATE,SPLIT",20,False
+E-1030,Khaled Mansour,Sales,2024-05-02,Travel,Parking fee at Dubai client site.,6.42,Parking,Thursday,0,6,70,"DUPLICATE,SPLIT",20,False
+E-1010,Evelyn Lee,Marketing,2024-05-03,Meals,Lunch at conference in Singapore.,28.52,Lunch,Friday,0,2,0,,54,True
+E-1003,Jean-Luc Moreau,Marketing,2024-05-05,Entertainment,"Client dinner at Le Gourmet, Paris.",256.17,Client,Sunday,0,2,20,WEEKEND,20,False
+E-1025,Rajiv Kumar,Finance,2024-05-06,Other,Bank charges for international wire transfer.,31.04,Bank,Monday,0,3,0,,20,True
+E-1037,Wei Zhang,R&D,2024-05-06,Office Supplies,Mouse and keyboard for research lab.,71.14,Mouse,Monday,0,7,0,,20,True
+E-1025,Rajiv Kumar,Finance,2024-05-08,Other,Bank charges for international wire transfer.,32.88,Bank,Wednesday,0,3,0,,20,True
+E-1021,James Williams,Sales,2024-05-09,Travel,Taxi fare for client visit in New York.,24.63,Taxi,Thursday,0,2,0,,23,True
+E-1030,Khaled Mansour,Sales,2024-05-10,Travel,Parking fee at Dubai client site.,10.23,Parking,Friday,0,1,40,DUPLICATE,20,False
+E-1025,Rajiv Kumar,Finance,2024-05-10,Other,Bank charges for international wire transfer.,25.7,Bank,Friday,0,2,40,DUPLICATE,20,False
+E-1037,Wei Zhang,R&D,2024-05-10,Office Supplies,Mouse and keyboard for research lab.,76.23,Mouse,Friday,0,7,0,,20,True
+E-1025,Rajiv Kumar,Finance,2024-05-11,Other,Bank charges for international wire transfer.,25.45,Bank,Saturday,0,2,60,"WEEKEND,DUPLICATE",20,False
