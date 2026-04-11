@@ -1,292 +1,227 @@
-🛡️ AuditGuard AI — Intelligent Fraud Detection for Employee Expenses
-📌 Project Overview
+# 🛡️ AuditGuard AI
+### Intelligent Fraud Detection for Employee Expenses
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square&logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi)
+![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?style=flat-square&logo=streamlit)
+![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?style=flat-square&logo=docker)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?style=flat-square&logo=sqlite)
+![Status](https://img.shields.io/badge/Status-Prototype%20Complete-brightgreen?style=flat-square)
 
-AuditGuard AI is an intelligent expense auditing platform designed to automatically detect suspicious employee reimbursement claims using rule-based fraud intelligence and risk scoring.
+> **"To build an intelligent financial oversight system that transforms expense auditing from manual verification into automated fraud prevention."**
 
-The system analyzes expense behavior in real time, assigns a fraud risk score (0–100), flags anomalies, and allows auditors to monitor high-risk transactions through a centralized dashboard.
+---
 
-By reducing manual audits and highlighting only risky claims, AuditGuard AI significantly improves financial oversight while saving organizational time and operational cost.
+## 📌 Overview
 
-📌 Problem It Solves
-
-Organizations lose millions annually due to:
-
-Duplicate reimbursements
-
-Weekend or policy-violating claims
-
-Split transactions to bypass approval limits
-
-Inflated travel or entertainment expenses
-
-Manual auditing inefficiencies
-
-Traditional auditing is reactive and slow.
-
-AuditGuard AI introduces proactive fraud detection through automated risk analysis and centralized monitoring.
-
-👥 Target Users (Personas)
-🧑‍💼 Finance Auditors
-
-Need a fast way to identify high-risk claims without reviewing thousands of transactions manually.
-
-👨‍💻 Employees
-
-Submit expenses digitally with transparent approval status and risk feedback.
-
-🏢 Finance Managers / CFOs
-
-Require fraud analytics, reporting, and workforce trust scoring insights.
-
-🎯 Vision Statement
-
-“To build an intelligent financial oversight system that transforms expense auditing from manual verification into automated fraud prevention.”
-
-🚀 Key Features / Goals
-✅ Core Features
-
-Real-time expense submission
-
-Automated fraud detection engine
-
-Risk scoring system (0–100)
-
-Employee trust scoring
-
-High-risk audit queue
-
-Employee fraud profiles
-
-Auto-approval for low-risk claims
-
-Role-based dashboards (Admin & Employee)
-
-⭐ Future Enhancements
-
-Machine learning fraud detection
-
-Behavioral anomaly tracking
-
-Policy rule engine
-
-Cloud-native deployment
-
-Advanced analytics dashboard
-
-📊 Success Metrics
-
-The system will be considered successful if it achieves:
-
-≥ 90% detection of policy violations
-
-Significant reduction in manual audits
-
-Faster claim approval turnaround time
-
-Clear fraud visibility for auditors
-
-Scalable and containerized architecture
-
-📌 Assumptions
-
-Organizations maintain digital expense records
-
-Employees submit truthful metadata
-
-Fraud patterns can initially be detected via rules
-
-SQLite is sufficient for prototype-scale deployment
-
-⚠ Constraints
-
-Rule-based engine (no ML yet)
-
-Local/Docker deployment for academic scope
-
-Basic authentication layer
-
-Prototype-level infrastructure
-
-🏗 System Architecture
-
-AuditGuard AI follows a containerized service-based architecture:
-
-Frontend (Streamlit)
-        ↓
-Backend API (FastAPI)
-        ↓
-Fraud Detection Engine
-        ↓
-SQLite Database
-        ↓
-Docker Container Environment
-Components
-
-Frontend: Streamlit dashboard
-
-Backend: FastAPI REST API
-
-Fraud Engine: Rule-based risk scoring logic
-
-Database: SQLite
-
-Containerization: Docker & Docker Compose
-
-All services communicate through Docker’s internal network.
-
-🧠 Application Flow
-
-Employee submits expense.
-
-Backend processes request.
-
-Fraud engine applies rules.
-
-Risk score and flags are generated.
-
-Data stored in database.
-
-Admin dashboard displays high-risk claims.
-
-Admin approves/rejects flagged expenses.
-
-🛠 Technology Stack
-Layer	Technology
-Frontend	Streamlit
-Backend	FastAPI
-Database	SQLite
-Visualization	Plotly
-Containerization	Docker
-Version Control	Git & GitHub
-Wireframes	Figma Free
-Architecture Diagram	Draw.io
-📂 Project Folder Structure
-app/                    → FastAPI backend
-dashboard/              → Streamlit frontend
-engine/                 → Fraud detection logic
-data/                   → Dataset files
-Dockerfile.backend
-Dockerfile.frontend
-docker-compose.yml
-requirements.txt
-auditguard.db
-README.md
-🌿 Branching Strategy
-
-This project follows GitHub Flow:
-
-main branch contains stable production-ready code.
-
-Feature branches are created for new functionality.
-
-Pull Requests are used before merging.
-
-Each feature is linked to a GitHub Issue.
-
-Example branches:
-
-feature-risk-legend
-feature-auth-improvement
-feature-dashboard-enhancement
-🚀 Quick Start – Local Development
-🔹 Prerequisites
-
-Docker Desktop installed
-
-Git installed
-
-Python 3.10+ (optional for manual run)
-
-🔹 Clone the Repository
-git clone <your-repository-url>
+**AuditGuard AI** is an intelligent expense auditing platform that automatically detects suspicious employee reimbursement claims using a rule-based fraud intelligence engine and a 0–100 risk scoring system.
+
+The system analyzes expense behavior in real time, flags anomalies, and surfaces high-risk transactions through a centralized auditor dashboard — significantly reducing manual review overhead and improving financial oversight.
+
+---
+
+## 🚨 Problem Statement
+
+Organizations lose millions annually due to fraudulent or policy-violating expense claims:
+
+- 🔁 **Duplicate reimbursements** submitted across pay periods
+- 📅 **Weekend / policy-violating claims** that bypass standard controls
+- ✂️ **Split transactions** engineered to circumvent approval limits
+- 💸 **Inflated travel or entertainment expenses**
+- 🐌 **Slow, reactive manual auditing** that misses patterns
+
+AuditGuard AI replaces reactive manual review with **proactive, automated fraud detection**.
+
+---
+
+## ✨ Features
+
+### ✅ Core (Implemented)
+| Feature | Description |
+|---|---|
+| Real-time Expense Submission | Employees submit claims via digital form |
+| Fraud Detection Engine | Rule-based heuristic scoring on every claim |
+| Risk Scoring (0–100) | Automated risk score assigned per submission |
+| Employee Trust Scoring | Cumulative trust score based on claim history |
+| High-Risk Audit Queue | Auditors see only flagged, prioritized claims |
+| Employee Fraud Profiles | Per-employee fraud history and flag breakdown |
+| Auto-Approval | Low-risk claims approved without manual review |
+| Role-Based Dashboards | Separate Admin and Employee views |
+
+### 🔭 Planned
+- Machine learning–based fraud detection
+- Behavioral anomaly tracking over time
+- Configurable policy rule engine
+- Cloud-native deployment (AWS / GCP)
+- Advanced analytics and reporting
+
+---
+
+## 🏗️ Architecture
+
+![AuditGuard AI Architecture](auditguard_architecture.svg)
+
+### Application Flow
+1. Employee submits an expense via the Streamlit frontend
+2. FastAPI backend receives and validates the request
+3. Fraud Engine applies heuristic rules and computes a risk score
+4. Results and flags are persisted in SQLite
+5. Admin dashboard renders high-risk claims in the audit queue
+6. Admin approves or rejects flagged expenses
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | Streamlit |
+| Backend | FastAPI |
+| Database | SQLite |
+| Fraud Engine | Custom Python (rule-based) |
+| Visualization | Plotly |
+| Containerization | Docker & Docker Compose |
+| Version Control | Git & GitHub |
+| Wireframes | Figma |
+| Architecture Diagrams | Draw.io |
+
+---
+
+## 📂 Project Structure
+
+```
+software-project/
+├── app/                    # FastAPI backend — routes & request handling
+├── dashboard/              # Streamlit frontend — UI components & views
+├── engine/                 # Fraud detection logic & risk scoring rules
+├── data/                   # Dataset files for testing and seeding
+├── Dockerfile.backend      # Docker image for FastAPI service
+├── Dockerfile.frontend     # Docker image for Streamlit service
+├── docker-compose.yml      # Service orchestration & networking
+├── requirements.txt        # Python dependencies
+├── auditguard.db           # SQLite database
+└── README.md
+```
+
+---
+
+## 🚀 Quick Start
+
+### Prerequisites
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and running
+- [Git](https://git-scm.com/) installed
+
+### Run with Docker
+```bash
+# 1. Clone the repository
+git clone <repository-url>
 cd software-project
-🔹 Run Using Docker
+
+# 2. Build and start all services
 docker compose up --build
-🔹 Access the Application
 
-Frontend (Streamlit):
-
-http://localhost:8501
-
-Backend API:
-
-http://localhost:8000/docs
-🔹 Stop Containers
+# 3. Stop containers
 docker compose down
-🐳 Docker Setup
+```
 
-The system runs in two containers:
+### Access the App
+| Service | URL |
+|---|---|
+| Frontend (Streamlit) | http://localhost:8501 |
+| Backend API Docs (Swagger) | http://localhost:8000/docs |
 
-frontend → Streamlit (Port 8501)
+---
 
-backend → FastAPI (Port 8000)
+## 🧠 Software Design
 
-Docker Compose manages:
+### Design Principles
+AuditGuard AI is built following **Clean Architecture** and **SOLID** principles:
 
-Service communication
+- **Modularity** — Independent service layers (Frontend, Backend, Fraud Engine) in separate containers allow isolated updates
+- **High Cohesion** — Each component has one responsibility: `engine/` handles scoring logic; `app/` handles routing
+- **Low Coupling** — The frontend communicates with the backend only through the API layer; the UI has no direct database access
+- **Abstraction** — Pydantic models handle data validation, abstracting raw JSON into structured Python objects
 
-Internal networking
+### Key Design Decisions
 
-Port exposure
+**Separated Engine Logic** — The scoring engine is decoupled from API routes so logic can be tested independently of the web framework.
 
-Environment configuration
+**Container-First Development** — Docker Compose manages internal networking so the frontend always resolves the backend service by DNS name, eliminating environment-specific bugs.
 
-📐 Architecture Diagram
+---
 
-The architecture diagram (Draw.io) includes:
+## 🌿 Branching Strategy
 
-Frontend → Backend → Fraud Engine → Database
+This project follows **GitHub Flow**:
 
-Docker container environment
+- `main` — stable, production-ready code at all times
+- Feature branches created for all new functionality
+- Pull Requests required before merging into `main`
+- Each branch linked to a GitHub Issue
 
-Deployment structure
+```
+main
+├── feature-risk-legend
+├── feature-auth-improvement
+└── feature-dashboard-enhancement
+```
 
-Data flow arrows and legend
+---
 
+## 👥 Target Users
 
-🎨 Figma Wireframes
+| Persona | Needs |
+|---|---|
+| 🧑‍💼 Finance Auditors | Fast identification of high-risk claims without manual bulk review |
+| 👨‍💻 Employees | Digital submission with transparent status and risk feedback |
+| 🏢 Finance Managers / CFOs | Fraud analytics, reporting, and workforce trust scoring |
 
-Six UI screens were designed using Figma Free:
+---
 
-Login Screen
+## 📊 Success Metrics
 
-Dashboard
+| Metric | Target |
+|---|---|
+| Policy violation detection rate | ≥ 90% |
+| Reduction in manual audit volume | Significant decrease |
+| Claim approval turnaround | Faster than manual baseline |
+| Fraud visibility | Clear, centralized audit view |
+| Deployment | Scalable & containerized |
 
-Submit Claim
+---
 
-My Claims
+## ⚠️ Assumptions & Constraints
 
-Audit Queue
+**Assumptions**
+- Organizations maintain digital expense records
+- Initial fraud patterns are detectable via deterministic rules
+- SQLite is sufficient for prototype-scale deployment
 
-Analytics
+**Constraints**
+- Rule-based engine only — no ML in current scope
+- Local / Docker deployment (academic prototype)
+- Basic authentication — no enterprise SSO
 
+---
 
-🧪 Development Tools
+## 🧪 Development Tools
 
-VS Code
+[VS Code](https://code.visualstudio.com/) · [Docker Desktop](https://www.docker.com/) · [GitHub Projects](https://github.com/features/issues) · [Figma](https://figma.com/) · [Draw.io](https://draw.io/)
 
-Docker Desktop
+---
 
-GitHub Projects
+## 📌 Project Status
 
-Figma
+**Prototype Complete** — The following are fully implemented and working:
 
-Draw.io
+- [x] Containerized backend (FastAPI) + frontend (Streamlit)
+- [x] Fraud detection engine with heuristic rules
+- [x] Risk scoring system (0–100)
+- [x] Admin and Employee role-based dashboards
+- [x] Docker Compose local deployment
 
-📌 Project Status
+---
 
-Prototype completed with:
-
-Containerized backend & frontend
-
-Working fraud detection engine
-
-Risk scoring system
-
-Admin & Employee dashboards
-
-Docker-based local deployment
-
-📎 License
-
-Academic Project – Software Engineering Course
+<div align="center">
+  <sub>Built with ❤️ · AuditGuard AI · Intelligent Financial Oversight</sub>
+</div>
